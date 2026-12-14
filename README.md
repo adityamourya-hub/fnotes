@@ -6,3 +6,4 @@ Open a lab for its study guide. Download its folder to rerun Jupyter, or open Re
 - [JackelLab](JackelLab/) · 17 notebooks
 - [MusielaLab](MusielaLab/) · 20 notebooks
 - [LevyLab](LevyLab/) · 9 notebooks
+- [BjorkLab](BjorkLab/) · 10 notebooks
