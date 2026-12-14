@@ -1,10 +1,25 @@
 # fnotes
 
-12 pandas functions and 80 executed Jupyter notebooks for studying pricing, hedging and trading rules. The examples run offline with synthetic data and place no orders.
+13 pandas functions, 80 book notebooks and one end-to-end reinforcement learning experiment. The examples run offline with synthetic data and place no orders.
+
+## [Trading bot · A2C with an LSTM](Trading_Bot.ipynb)
+
+Compare a price-only agent with one that also observes low prices, volume, SMA, RSI and OBV. Each agent averages three trained policies. Inspect next-open fills, equity, drawdowns, fee sensitivity and the effect of shifting trades to different dates.
+
+From the repository root in a virtual environment, run
+
+```sh
+python3 -m pip install -r requirements-rl.txt
+python3 -m jupyterlab Trading_Bot.ipynb
+```
+
+Choose **Run All**. The default market combines the synthetic Levy closes with simulated opens, ranges and volume. To supply your own history, change `SOURCE` in the first cell to a CSV path with `Date,Open,High,Low,Close,Volume`. Keep the notebook, [training module](trading_bot.py), [indicators](technical_indicators.py) and [sample](LevyLab/sample.csv) in their repository locations.
+
+The workflow takes inspiration from [Vishnu Kanduri’s notebook](https://github.com/vishnukanduri/Trading-Bot/blob/main/Trading_Bot.ipynb). The original GME CSV is absent from that repository. This implementation uses PyTorch and Gymnasium and makes decisions after each completed bar.
 
 ## Quick start
 
-Use Python 3.11+ in a virtual environment. For the standalone [technical_indicators.py](technical_indicators.py) module, install `numpy pandas scipy`. For all labs, run `python3 -m pip install -r requirements.txt` from the repository root.
+Use Python 3.11+ in a virtual environment. For the standalone [technical_indicators.py](technical_indicators.py) module, install `numpy pandas scipy`. For the five book labs, run `python3 -m pip install -r requirements.txt` from the repository root.
 
 ```python
 import pandas as pd
@@ -26,6 +41,7 @@ Each function accepts a DataFrame with an increasing unique index and positive `
 |moving_average, exponential_moving_average|MA_20, EMA_20|
 |momentum, rate_of_change|Momentum_10 in price units, ROC_10 as a fraction|
 |bollinger_bands, relative_strength_index|Upper_20, Lower_20, RSI_14|
+|on_balance_volume|OBV starting at zero, requires nonnegative Volume|
 |realized_volatility, gjr_volatility|RV_21, GJR_vol as annual decimals|
 |expected_shortfall|ES95_5 as a five-day fractional loss under zero-drift lognormal scenarios|
 |trend_target|Target between zero and one, requires GJR_vol|

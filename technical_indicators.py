@@ -78,6 +78,18 @@ def relative_strength_index(df, n=14):
     return _append(df, **{f"RSI_{n}": (100*up/total).mask(total == 0, 50)})
 
 
+def on_balance_volume(df):
+    """Append cumulative signed Volume. Start at zero and ignore flat closes."""
+    s = _close(df)
+    if "Volume" not in df:
+        raise ValueError("Expected a Volume column")
+    volume = df["Volume"].astype(float)
+    if not np.isfinite(volume).all() or (volume < 0).any():
+        raise ValueError("Volume must be finite and nonnegative")
+    signed = np.sign(s.diff()).fillna(0) * volume
+    return _append(df, OBV=signed.cumsum())
+
+
 def realized_volatility(df, n=21):
     """Annualized sample standard deviation of daily log changes."""
     if _period(n) < 2:

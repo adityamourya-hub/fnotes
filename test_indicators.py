@@ -57,3 +57,11 @@ class Indicators(unittest.TestCase):
         vol = lambda sign: ti.gjr_volatility(pd.DataFrame(
             {"Close": [100., 100*np.exp(sign*.05)]})).GJR_vol.iloc[-1]
         self.assertGreater(vol(-1), vol(1))
+
+    def test_obv(self):
+        df = pd.DataFrame({"Close": [3, 5, 5, 4], "Volume": [9, 7, 6, 2]})
+        self.assertEqual(ti.on_balance_volume(df).OBV.tolist(), [0, 7, 7, 5])
+        self.assertNotIn("OBV", df)
+        for bad in (-1, np.nan, np.inf):
+            with self.assertRaises(ValueError):
+                ti.on_balance_volume(df.assign(Volume=bad))

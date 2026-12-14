@@ -8,9 +8,7 @@ root = Path(__file__).resolve().parent
 for folder in [root, *sorted(root.glob("*Lab"))]:
     subprocess.run([sys.executable, "-m", "unittest"], cwd=folder, check=True)
 
-paths = sorted(root.glob("*Lab/*.ipynb"))
-if not paths:
-    raise RuntimeError("No labs found")
+paths = [root / "Trading_Bot.ipynb", *sorted(root.glob("*Lab/*.ipynb"))]
 count = 0
 for path in paths:
     cells = json.loads(path.read_text(encoding="utf8"))["cells"]
