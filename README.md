@@ -64,7 +64,7 @@ Open a notebook on GitHub or download a lab and open Reader.html locally. Each f
 
 ## Verification
 
-Run `python3 check.py` at the root to run isolated unit tests and check saved notebook execution records. To recompute outputs, enter a lab and run `python3 verify.py`. The offline readers are snapshots. The original books are excluded.
+Run `python3 check.py` at the root to run isolated unit tests and check saved notebook execution records. The bot tests skip when PyTorch or Gymnasium is absent. To recompute book outputs, enter a lab and run `python3 verify.py`. The offline readers are snapshots. The original books are excluded.
 
 ## Package installation
 
