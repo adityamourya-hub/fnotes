@@ -1,0 +1,1260 @@
+section,heading,PDF_page,print_page,parent_chapter_notebook
+1.1,Introduction,26,5,01_Markets.ipynb
+1.2,The time value of money,26,5,01_Markets.ipynb
+1.3,Equities,28,7,01_Markets.ipynb
+1.3.1,Dividends,33,12,01_Markets.ipynb
+1.3.2,Stock splits,34,13,01_Markets.ipynb
+1.4,Commodities,35,14,01_Markets.ipynb
+1.5,Currencies,36,15,01_Markets.ipynb
+1.6,Indices,38,17,01_Markets.ipynb
+1.7,Fixed-income securities,38,17,01_Markets.ipynb
+1.8,Inflation-proof bonds,40,19,01_Markets.ipynb
+1.9,Forwards and futures,42,21,01_Markets.ipynb
+1.9.1,A first example of no arbitrage,43,22,01_Markets.ipynb
+1.10,Summary,45,24,01_Markets.ipynb
+2.1,Introduction,46,25,01_Markets.ipynb
+2.2,Options,46,25,01_Markets.ipynb
+2.3,Definition of common terms,52,31,01_Markets.ipynb
+2.4,Payoff diagrams,54,33,01_Markets.ipynb
+2.4.1,Other representations of value,57,36,01_Markets.ipynb
+2.5,Writing options,58,37,01_Markets.ipynb
+2.6,Margin,58,37,01_Markets.ipynb
+2.7,Market conventions,58,37,01_Markets.ipynb
+2.8,The value of the option before expiry,59,38,01_Markets.ipynb
+2.9,Factors affecting derivatives prices,59,38,01_Markets.ipynb
+2.10,Speculation and gearing,61,40,01_Markets.ipynb
+2.11,Early exercise,62,41,01_Markets.ipynb
+2.12,Put-call parity,62,41,01_Markets.ipynb
+2.13,Binaries or digitals,64,43,01_Markets.ipynb
+2.14,Bull and bear spreads,65,44,01_Markets.ipynb
+2.15,Straddles and strangles,67,46,01_Markets.ipynb
+2.16,Risk reversal,68,47,01_Markets.ipynb
+2.17,Butterflies and condors,70,49,01_Markets.ipynb
+2.18,Calendar spreads,70,49,01_Markets.ipynb
+2.19,LEAPS and FLEX,72,51,01_Markets.ipynb
+2.20,Warrants,72,51,01_Markets.ipynb
+2.21,Convertible bonds,72,51,01_Markets.ipynb
+2.22,Over the counter options,72,51,01_Markets.ipynb
+2.23,Summary,74,53,01_Markets.ipynb
+3.1,Introduction,76,55,01_Markets.ipynb
+3.2,The popular forms of ‘analysis’,76,55,01_Markets.ipynb
+3.3,Why we need a model for randomness: Jensen’s Inequality,77,56,01_Markets.ipynb
+3.4,"Similarities between equities, currencies, commodities and indices",79,58,01_Markets.ipynb
+3.5,Examining returns,79,58,01_Markets.ipynb
+3.6,Timescales,83,62,01_Markets.ipynb
+3.6.1,The drift,86,65,01_Markets.ipynb
+3.6.2,The volatility,86,65,01_Markets.ipynb
+3.7,Estimating volatility,86,65,01_Markets.ipynb
+3.8,The random walk on a spreadsheet,88,67,01_Markets.ipynb
+3.9,The Wiener process,88,67,01_Markets.ipynb
+3.10,"The widely accepted model for equities, currencies, commodities and indices",90,69,01_Markets.ipynb
+3.11,Summary,90,69,01_Markets.ipynb
+4.1,Introduction,92,71,01_Markets.ipynb
+4.2,A motivating example,92,71,01_Markets.ipynb
+4.3,The Markov property,94,73,01_Markets.ipynb
+4.4,The martingale property,94,73,01_Markets.ipynb
+4.5,Quadratic variation,94,73,01_Markets.ipynb
+4.6,Brownian motion,95,74,01_Markets.ipynb
+4.7,Stochastic integration,96,75,01_Markets.ipynb
+4.8,Stochastic differential equations,97,76,01_Markets.ipynb
+4.9,The mean square limit,98,77,01_Markets.ipynb
+4.10,Functions of stochastic variables and Itô’s lemma,99,78,01_Markets.ipynb
+4.11,Interpretation of Itô’s lemma,101,80,01_Markets.ipynb
+4.12,Itô and Taylor,102,81,01_Markets.ipynb
+4.12.1,The intuition,103,82,01_Markets.ipynb
+4.12.2,Simple generalization,104,83,01_Markets.ipynb
+4.13,Itô in higher dimensions,104,83,01_Markets.ipynb
+4.14,Some pertinent examples,105,84,01_Markets.ipynb
+4.14.1,Brownian motion with drift,105,84,01_Markets.ipynb
+4.14.2,The lognormal random walk,106,85,01_Markets.ipynb
+4.14.3,A mean-reverting random walk,107,86,01_Markets.ipynb
+4.14.4,And another mean-reverting random walk,109,88,01_Markets.ipynb
+4.15,Summary,111,90,01_Markets.ipynb
+5.1,Introduction,112,91,02_Vanilla.ipynb
+5.2,A very special portfolio,112,91,02_Vanilla.ipynb
+5.3,Elimination of risk: delta hedging,114,93,02_Vanilla.ipynb
+5.4,No arbitrage,114,93,02_Vanilla.ipynb
+5.5,The Black–Scholes equation,115,94,02_Vanilla.ipynb
+5.6,The Black–Scholes assumptions,116,95,02_Vanilla.ipynb
+5.7,Final conditions,117,96,02_Vanilla.ipynb
+5.8,Options on dividend-paying equities,118,97,02_Vanilla.ipynb
+5.9,Currency options,118,97,02_Vanilla.ipynb
+5.10,Commodity options,119,98,02_Vanilla.ipynb
+5.11,Options on futures,119,98,02_Vanilla.ipynb
+5.12,Some other ways of deriving the Black–Scholes equation,119,98,02_Vanilla.ipynb
+5.12.1,The martingale approach,119,98,02_Vanilla.ipynb
+5.12.2,The binomial model,119,98,02_Vanilla.ipynb
+5.12.3,CAPM/utility,120,99,02_Vanilla.ipynb
+5.13,Summary,120,99,02_Vanilla.ipynb
+6.1,Introduction,122,101,02_Vanilla.ipynb
+6.2,Putting the Black–Scholes equation into historical perspective,122,101,02_Vanilla.ipynb
+6.3,The meaning of the terms in the Black–Scholes equation,123,102,02_Vanilla.ipynb
+6.4,Boundary and initial/final conditions,125,104,02_Vanilla.ipynb
+6.5,Some solution methods,125,104,02_Vanilla.ipynb
+6.5.1,Transformation to constant coefficient diffusion equation,125,104,02_Vanilla.ipynb
+6.5.2,Green’s functions,126,105,02_Vanilla.ipynb
+6.5.3,Series solution,126,105,02_Vanilla.ipynb
+6.6,Similarity reductions,127,106,02_Vanilla.ipynb
+6.7,Other analytical techniques,128,107,02_Vanilla.ipynb
+6.8,Numerical solution,129,108,02_Vanilla.ipynb
+6.9,Summary,129,108,02_Vanilla.ipynb
+7.1,Introduction,130,109,02_Vanilla.ipynb
+7.2,"Derivation of the formulae for calls, puts and simple digitals",131,110,02_Vanilla.ipynb
+7.2.1,Formula for a call,135,114,02_Vanilla.ipynb
+7.2.2,Formula for a put,139,118,02_Vanilla.ipynb
+7.2.3,Formula for a binary call,140,119,02_Vanilla.ipynb
+7.2.4,Formula for a binary put,141,120,02_Vanilla.ipynb
+7.3,Delta,142,121,02_Vanilla.ipynb
+7.4,Gamma,144,123,02_Vanilla.ipynb
+7.5,Theta,145,124,02_Vanilla.ipynb
+7.6,Speed,147,126,02_Vanilla.ipynb
+7.7,Vega,148,127,02_Vanilla.ipynb
+7.8,Rho,150,129,02_Vanilla.ipynb
+7.9,Implied volatility,151,130,02_Vanilla.ipynb
+7.10,A classification of hedging types,155,134,02_Vanilla.ipynb
+7.10.1,Why hedge?,155,134,02_Vanilla.ipynb
+7.10.2,The two main classifications,155,134,02_Vanilla.ipynb
+7.10.3,Delta hedging,155,134,02_Vanilla.ipynb
+7.10.4,Gamma hedging,155,134,02_Vanilla.ipynb
+7.10.5,Vega hedging,156,135,02_Vanilla.ipynb
+7.10.6,Static hedging,156,135,02_Vanilla.ipynb
+7.10.7,Margin hedging,156,135,02_Vanilla.ipynb
+7.10.8,Crash (platinum) hedging,157,136,02_Vanilla.ipynb
+7.11,Summary,157,136,02_Vanilla.ipynb
+8.1,Introduction,160,139,02_Vanilla.ipynb
+8.2,"Dividends, foreign interest and cost of carry",160,139,02_Vanilla.ipynb
+8.3,Dividend structures,161,140,02_Vanilla.ipynb
+8.4,Dividend payments and no arbitrage,161,140,02_Vanilla.ipynb
+8.5,The behavior of an option value across a dividend date,162,141,02_Vanilla.ipynb
+8.6,Commodities,164,143,02_Vanilla.ipynb
+8.6.1,Futures prices and arbitrage,165,144,02_Vanilla.ipynb
+8.6.2,Storage costs,165,144,02_Vanilla.ipynb
+8.6.3,Convenience yield,165,144,02_Vanilla.ipynb
+8.6.4,Cost of carry,166,145,02_Vanilla.ipynb
+8.6.5,Effect on options,166,145,02_Vanilla.ipynb
+8.7,Stock borrowing and repo,166,145,02_Vanilla.ipynb
+8.8,Time-dependent parameters,168,147,02_Vanilla.ipynb
+8.9,Formulae for power options,170,149,02_Vanilla.ipynb
+8.10,The log contract,170,149,02_Vanilla.ipynb
+8.11,Summary,171,150,02_Vanilla.ipynb
+9.1,Introduction,172,151,02_Vanilla.ipynb
+9.2,The perpetual American put,172,151,02_Vanilla.ipynb
+9.3,Perpetual American call with dividends,176,155,02_Vanilla.ipynb
+9.4,Mathematical formulation for general payoff,177,156,02_Vanilla.ipynb
+9.5,Local solution for call with constant dividend yield,180,159,02_Vanilla.ipynb
+9.6,Other dividend structures,181,160,02_Vanilla.ipynb
+9.7,One-touch options,182,161,02_Vanilla.ipynb
+9.8,Other features in American-style contracts,183,162,02_Vanilla.ipynb
+9.8.1,Bermudan options,184,163,02_Vanilla.ipynb
+9.8.2,Make your mind up,184,163,02_Vanilla.ipynb
+9.9,Other issues,186,165,02_Vanilla.ipynb
+9.9.1,Non-linearity,186,165,02_Vanilla.ipynb
+9.9.2,Free-boundary problems,186,165,02_Vanilla.ipynb
+9.9.3,Numerical solution,188,167,02_Vanilla.ipynb
+9.10,Summary,189,168,02_Vanilla.ipynb
+10.1,Introduction,190,169,03_Hedge_Risk.ipynb
+10.2,The transition probability density function,190,169,03_Hedge_Risk.ipynb
+10.3,A trinomial model for the random walk,191,170,03_Hedge_Risk.ipynb
+10.4,The forward equation,192,171,03_Hedge_Risk.ipynb
+10.5,The steady-state distribution,194,173,03_Hedge_Risk.ipynb
+10.6,The backward equation,195,174,03_Hedge_Risk.ipynb
+10.7,First-exit times,196,175,03_Hedge_Risk.ipynb
+10.8,Cumulative distribution functions for first-exit times,197,176,03_Hedge_Risk.ipynb
+10.9,Expected first-exit times,198,177,03_Hedge_Risk.ipynb
+10.10,Another example of optimal stopping,199,178,03_Hedge_Risk.ipynb
+10.11,Expectations and Black–Scholes,200,179,03_Hedge_Risk.ipynb
+10.12,A common misconception,202,181,03_Hedge_Risk.ipynb
+10.13,Summary,202,181,03_Hedge_Risk.ipynb
+11.1,Introduction,204,183,03_Hedge_Risk.ipynb
+11.2,Multi-dimensional lognormal random walks,204,183,03_Hedge_Risk.ipynb
+11.3,Measuring correlations,205,184,03_Hedge_Risk.ipynb
+11.4,Options on many underlyings,207,186,03_Hedge_Risk.ipynb
+11.5,The pricing formula for European non-path-dependent options on dividend-paying assets,208,187,03_Hedge_Risk.ipynb
+11.6,Exchanging one asset for another: A similarity solution,209,188,03_Hedge_Risk.ipynb
+11.7,Quantos,210,189,03_Hedge_Risk.ipynb
+11.8,Two examples,212,191,03_Hedge_Risk.ipynb
+11.9,Other features,212,191,03_Hedge_Risk.ipynb
+11.10,Realities of pricing basket options,215,194,03_Hedge_Risk.ipynb
+11.10.1,Easy problems,215,194,03_Hedge_Risk.ipynb
+11.10.2,Medium problems,215,194,03_Hedge_Risk.ipynb
+11.10.3,Hard problems,215,194,03_Hedge_Risk.ipynb
+11.11,Realities of hedging basket options,215,194,03_Hedge_Risk.ipynb
+11.12,Correlation versus cointegration,216,195,03_Hedge_Risk.ipynb
+11.13,Summary,216,195,03_Hedge_Risk.ipynb
+12.1,Introduction,218,197,03_Hedge_Risk.ipynb
+12.2,What if implied and actual volatilities are different?,219,198,03_Hedge_Risk.ipynb
+12.3,Implied versus actual; delta hedging but using which volatility?,220,199,03_Hedge_Risk.ipynb
+12.4,"Case 1: Hedge with actual volatility, σ",221,200,03_Hedge_Risk.ipynb
+12.5,"Case 2: Hedge with implied volatility, σ",223,202,03_Hedge_Risk.ipynb
+12.5.1,The expected profit after hedging using implied volatility,224,203,03_Hedge_Risk.ipynb
+12.5.2,The variance of profit after hedging using implied volatility,227,206,03_Hedge_Risk.ipynb
+12.5.3,Hedging with different volatilities,231,210,03_Hedge_Risk.ipynb
+12.6,Portfolios when hedging with implied volatility,233,212,03_Hedge_Risk.ipynb
+12.6.1,Expectation,233,212,03_Hedge_Risk.ipynb
+12.6.2,Variance,234,213,03_Hedge_Risk.ipynb
+12.6.3,Portfolio optimization possibilities,234,213,03_Hedge_Risk.ipynb
+12.7,Hedging when implied volatility is stochastic,236,215,03_Hedge_Risk.ipynb
+12.7.1,"Case 1: Hedge with actual volatility, σ",236,215,03_Hedge_Risk.ipynb
+12.7.2,"Case 2: Hedge with implied volatility, σ?",236,215,03_Hedge_Risk.ipynb
+12.8,How does implied volatility behave?,237,216,03_Hedge_Risk.ipynb
+12.8.1,Sticky strike,237,216,03_Hedge_Risk.ipynb
+12.8.2,Sticky delta,237,216,03_Hedge_Risk.ipynb
+12.8.3,Time-periodic behavior,238,217,03_Hedge_Risk.ipynb
+12.9,Summary,240,219,03_Hedge_Risk.ipynb
+13.1,Introduction,246,225,04_Bonds_Trees.ipynb
+13.2,Simple fixed-income contracts and features,246,225,04_Bonds_Trees.ipynb
+13.2.1,The zero-coupon bond,246,225,04_Bonds_Trees.ipynb
+13.2.2,The coupon-bearing bond,247,226,04_Bonds_Trees.ipynb
+13.2.3,The money market account,249,228,04_Bonds_Trees.ipynb
+13.2.4,Floating rate bonds,249,228,04_Bonds_Trees.ipynb
+13.2.5,Forward rate agreements,249,228,04_Bonds_Trees.ipynb
+13.2.6,Repos,250,229,04_Bonds_Trees.ipynb
+13.2.7,STRIPS,250,229,04_Bonds_Trees.ipynb
+13.2.8,Amortization,250,229,04_Bonds_Trees.ipynb
+13.2.9,Call provision,250,229,04_Bonds_Trees.ipynb
+13.3,International bond markets,250,229,04_Bonds_Trees.ipynb
+13.3.1,United States of America,250,229,04_Bonds_Trees.ipynb
+13.3.2,United Kingdom,251,230,04_Bonds_Trees.ipynb
+13.3.3,Japan,251,230,04_Bonds_Trees.ipynb
+13.4,Accrued interest,251,230,04_Bonds_Trees.ipynb
+13.5,Day-count conventions,251,230,04_Bonds_Trees.ipynb
+13.6,Continuously and discretely compounded interest,252,231,04_Bonds_Trees.ipynb
+13.7,Measures of yield,252,231,04_Bonds_Trees.ipynb
+13.7.1,Current yield,252,231,04_Bonds_Trees.ipynb
+13.7.2,The yield to maturity (YTM) or internal rate of return (IRR),253,232,04_Bonds_Trees.ipynb
+13.8,The yield curve,254,233,04_Bonds_Trees.ipynb
+13.9,Price/yield relationship,254,233,04_Bonds_Trees.ipynb
+13.10,Duration,254,233,04_Bonds_Trees.ipynb
+13.11,Convexity,258,237,04_Bonds_Trees.ipynb
+13.12,An example,260,239,04_Bonds_Trees.ipynb
+13.13,Hedging,260,239,04_Bonds_Trees.ipynb
+13.14,Time-dependent interest rate,262,241,04_Bonds_Trees.ipynb
+13.15,Discretely paid coupons,263,242,04_Bonds_Trees.ipynb
+13.16,Forward rates and bootstrapping,263,242,04_Bonds_Trees.ipynb
+13.16.1,Discrete data,264,243,04_Bonds_Trees.ipynb
+13.16.2,On a spreadsheet,267,246,04_Bonds_Trees.ipynb
+13.17,Interpolation,270,249,04_Bonds_Trees.ipynb
+13.18,Summary,270,249,04_Bonds_Trees.ipynb
+14.1,Introduction,272,251,04_Bonds_Trees.ipynb
+14.2,The vanilla interest rate swap,272,251,04_Bonds_Trees.ipynb
+14.3,Comparative advantage,274,253,04_Bonds_Trees.ipynb
+14.4,The swap curve,275,254,04_Bonds_Trees.ipynb
+14.5,Relationship between swaps and bonds,275,254,04_Bonds_Trees.ipynb
+14.6,Bootstrapping,278,257,04_Bonds_Trees.ipynb
+14.7,Other features of swaps contracts,278,257,04_Bonds_Trees.ipynb
+14.8,Other types of swap,279,258,04_Bonds_Trees.ipynb
+14.8.1,Basis rate swap,279,258,04_Bonds_Trees.ipynb
+14.8.2,Equity swaps,280,259,04_Bonds_Trees.ipynb
+14.8.3,Currency swaps,280,259,04_Bonds_Trees.ipynb
+14.9,Summary,280,259,04_Bonds_Trees.ipynb
+15.1,Introduction,282,261,04_Bonds_Trees.ipynb
+15.2,Equities can go down as well as up,283,262,04_Bonds_Trees.ipynb
+15.3,The option value,285,264,04_Bonds_Trees.ipynb
+15.4,Which part of our ‘model’ didn’t we need?,287,266,04_Bonds_Trees.ipynb
+15.5,Why should this ‘theoretical price’ be the ‘market price’?,288,267,04_Bonds_Trees.ipynb
+15.5.1,The role of expectations,288,267,04_Bonds_Trees.ipynb
+15.6,How did I know to sell 12 of the stock for hedging?,288,267,04_Bonds_Trees.ipynb
+15.6.1,The general formula for delta,289,268,04_Bonds_Trees.ipynb
+15.7,How does this change if interest rates are non-zero?,290,269,04_Bonds_Trees.ipynb
+15.8,Is the stock itself correctly priced?,290,269,04_Bonds_Trees.ipynb
+15.9,Complete markets,291,270,04_Bonds_Trees.ipynb
+15.10,The real and risk-neutral worlds,293,272,04_Bonds_Trees.ipynb
+15.10.1,Non-zero interest rates,295,274,04_Bonds_Trees.ipynb
+15.11,And now using symbols,295,274,04_Bonds_Trees.ipynb
+15.11.1,Average asset change,296,275,04_Bonds_Trees.ipynb
+15.11.2,Standard deviation of asset price change,297,276,04_Bonds_Trees.ipynb
+15.12,An equation for the value of an option,297,276,04_Bonds_Trees.ipynb
+15.12.1,Hedging,297,276,04_Bonds_Trees.ipynb
+15.12.2,No arbitrage,298,277,04_Bonds_Trees.ipynb
+15.13,Where did the probability p go?,299,278,04_Bonds_Trees.ipynb
+15.14,Counterintuitive?,300,279,04_Bonds_Trees.ipynb
+15.15,The binomial tree,300,279,04_Bonds_Trees.ipynb
+15.16,The asset price distribution,301,280,04_Bonds_Trees.ipynb
+15.17,Valuing back down the tree,301,280,04_Bonds_Trees.ipynb
+15.18,Programming the binomial method,307,286,04_Bonds_Trees.ipynb
+15.19,The greeks,308,287,04_Bonds_Trees.ipynb
+15.20,Early exercise,310,289,04_Bonds_Trees.ipynb
+15.21,The continuous-time limit,312,291,04_Bonds_Trees.ipynb
+15.22,"No arbitrage in the binomial, Black–Scholes and ‘other’ worlds",312,291,04_Bonds_Trees.ipynb
+15.23,Summary,313,292,04_Bonds_Trees.ipynb
+16.1,Introduction,316,295,04_Bonds_Trees.ipynb
+16.2,Why we like the Normal distribution: the Central Limit Theorem,316,295,04_Bonds_Trees.ipynb
+16.3,Normal versus lognormal,317,296,04_Bonds_Trees.ipynb
+16.4,Does my tail look fat in this?,318,297,04_Bonds_Trees.ipynb
+16.4.1,Probability of a 20% SPX fall: empirical,319,298,04_Bonds_Trees.ipynb
+16.4.2,Probability of a 20% SPX fall: theoretical,319,298,04_Bonds_Trees.ipynb
+16.5,"Use a different distribution, perhaps",319,298,04_Bonds_Trees.ipynb
+16.6,Serial Autocorrelation,320,299,04_Bonds_Trees.ipynb
+16.7,Summary,320,299,04_Bonds_Trees.ipynb
+17.1,Introduction,322,301,05_Portfolios.ipynb
+17.2,The rules of blackjack,323,302,05_Portfolios.ipynb
+17.3,Beating the dealer,324,303,05_Portfolios.ipynb
+17.3.1,Summary of winning at blackjack,325,304,05_Portfolios.ipynb
+17.4,The distribution of profit in blackjack,326,305,05_Portfolios.ipynb
+17.5,The Kelly criterion,327,306,05_Portfolios.ipynb
+17.6,Can you win at roulette?,330,309,05_Portfolios.ipynb
+17.7,Horse race betting and no arbitrage,331,310,05_Portfolios.ipynb
+17.7.1,Setting the odds in a sporting game,331,310,05_Portfolios.ipynb
+17.7.2,The mathematics,331,310,05_Portfolios.ipynb
+17.8,Arbitrage,332,311,05_Portfolios.ipynb
+17.8.1,How best to profit from the opportunity?,333,312,05_Portfolios.ipynb
+17.9,How to bet,334,313,05_Portfolios.ipynb
+17.10,Summary,336,315,05_Portfolios.ipynb
+18.1,Introduction,338,317,05_Portfolios.ipynb
+18.2,Diversification,339,318,05_Portfolios.ipynb
+18.2.1,Uncorrelated assets,340,319,05_Portfolios.ipynb
+18.3,Modern Portfolio Theory,340,319,05_Portfolios.ipynb
+18.3.1,Including a risk-free investment,343,322,05_Portfolios.ipynb
+18.4,Where do I want to be on the efficient frontier?,344,323,05_Portfolios.ipynb
+18.5,Markowitz in practice,346,325,05_Portfolios.ipynb
+18.6,Capital Asset Pricing Model,346,325,05_Portfolios.ipynb
+18.6.1,The single-index model,346,325,05_Portfolios.ipynb
+18.6.2,Choosing the optimal portfolio,348,327,05_Portfolios.ipynb
+18.7,The multi-index model,348,327,05_Portfolios.ipynb
+18.8,Cointegration,349,328,05_Portfolios.ipynb
+18.9,Performance measurement,350,329,05_Portfolios.ipynb
+18.10,Summary,351,330,05_Portfolios.ipynb
+19.1,Introduction,352,331,05_Portfolios.ipynb
+19.2,Definition of value at risk,352,331,05_Portfolios.ipynb
+19.3,VaR for a single asset,353,332,05_Portfolios.ipynb
+19.4,VaR for a portfolio,355,334,05_Portfolios.ipynb
+19.5,VaR for derivatives,356,335,05_Portfolios.ipynb
+19.5.1,The delta approximation,356,335,05_Portfolios.ipynb
+19.5.2,Which volatility do I use?,356,335,05_Portfolios.ipynb
+19.5.3,The delta-gamma approximation,357,336,05_Portfolios.ipynb
+19.5.4,Use of valuation models,358,337,05_Portfolios.ipynb
+19.5.5,Fixed-income portfolios,358,337,05_Portfolios.ipynb
+19.6,Simulations,359,338,05_Portfolios.ipynb
+19.6.1,Monte Carlo,359,338,05_Portfolios.ipynb
+19.6.2,Bootstrapping,359,338,05_Portfolios.ipynb
+19.7,Use of VaR as a performance measure,360,339,05_Portfolios.ipynb
+19.8,Introductory extreme value theory,360,339,05_Portfolios.ipynb
+19.8.1,Some EVT results,362,341,05_Portfolios.ipynb
+19.9,Coherence,362,341,05_Portfolios.ipynb
+19.10,Summary,363,342,05_Portfolios.ipynb
+20.1,Introduction,364,343,06_Signals.ipynb
+20.2,Technical analysis,364,343,06_Signals.ipynb
+20.2.1,Plotting,365,344,06_Signals.ipynb
+20.2.2,Support and resistance,366,345,06_Signals.ipynb
+20.2.3,Trendlines,366,345,06_Signals.ipynb
+20.2.4,Moving averages,366,345,06_Signals.ipynb
+20.2.5,Relative strength,366,345,06_Signals.ipynb
+20.2.6,Oscillators,366,345,06_Signals.ipynb
+20.2.7,Bollinger bands,369,348,06_Signals.ipynb
+20.2.8,Miscellaneous patterns,369,348,06_Signals.ipynb
+20.2.9,Japanese candlesticks,370,349,06_Signals.ipynb
+20.2.10,Point and figure charts,374,353,06_Signals.ipynb
+20.3,Wave theory,374,353,06_Signals.ipynb
+20.3.1,Elliott waves and Fibonacci numbers,376,355,06_Signals.ipynb
+20.3.2,Gann charts,376,355,06_Signals.ipynb
+20.4,Other analytics,376,355,06_Signals.ipynb
+20.5,Market microstructure modeling,377,356,06_Signals.ipynb
+20.5.1,Effect of demand on price,377,356,06_Signals.ipynb
+20.5.2,Combining market microstructure and option theory,378,357,06_Signals.ipynb
+20.5.3,Imitation,378,357,06_Signals.ipynb
+20.6,Crisis prediction,378,357,06_Signals.ipynb
+20.7,Summary,378,357,06_Signals.ipynb
+21.1,Introduction,380,359,06_Signals.ipynb
+21.2,Aims,380,359,06_Signals.ipynb
+21.3,Object of the game,380,359,06_Signals.ipynb
+21.4,Rules of the game,380,359,06_Signals.ipynb
+21.5,Notes,382,361,06_Signals.ipynb
+21.6,How to fill in your trading sheet,382,361,06_Signals.ipynb
+21.6.1,During a trading round,382,361,06_Signals.ipynb
+21.6.2,At the end of the game,383,362,06_Signals.ipynb
+22.1,Introduction,388,367,07_Exotics.ipynb
+22.2,Option classification,389,368,07_Exotics.ipynb
+22.3,Time dependence,389,368,07_Exotics.ipynb
+22.4,Cashflows,390,369,07_Exotics.ipynb
+22.5,Path dependence,392,371,07_Exotics.ipynb
+22.5.1,Strong path dependence,392,371,07_Exotics.ipynb
+22.5.2,Weak path dependence,392,371,07_Exotics.ipynb
+22.6,Dimensionality,393,372,07_Exotics.ipynb
+22.7,The order of an option,394,373,07_Exotics.ipynb
+22.8,Embedded decisions,395,374,07_Exotics.ipynb
+22.9,Classification tables,396,375,07_Exotics.ipynb
+22.10,Examples of exotic options,396,375,07_Exotics.ipynb
+22.10.1,Compounds and choosers,396,375,07_Exotics.ipynb
+22.10.2,Range notes,400,379,07_Exotics.ipynb
+22.10.3,Barrier options,402,381,07_Exotics.ipynb
+22.10.4,Asian options,402,381,07_Exotics.ipynb
+22.10.5,Lookback options,404,383,07_Exotics.ipynb
+22.11,Summary of math/coding consequences,404,383,07_Exotics.ipynb
+22.12,Summary,405,384,07_Exotics.ipynb
+23.1,Introduction,406,385,07_Exotics.ipynb
+23.2,Different types of barrier options,407,386,07_Exotics.ipynb
+23.3,Pricing methodologies,408,387,07_Exotics.ipynb
+23.3.1,Monte Carlo simulation,408,387,07_Exotics.ipynb
+23.3.2,Partial differential equations,409,388,07_Exotics.ipynb
+23.4,Pricing barriers in the partial differential equation framework,409,388,07_Exotics.ipynb
+23.4.1,‘Out’ barriers,409,388,07_Exotics.ipynb
+23.4.2,‘In’ barriers,410,389,07_Exotics.ipynb
+23.4.3,Some formulae when volatility is constant,410,389,07_Exotics.ipynb
+23.4.4,Some more examples,414,393,07_Exotics.ipynb
+23.5,Other features in barrier-style options,418,397,07_Exotics.ipynb
+23.5.1,Early exercise,418,397,07_Exotics.ipynb
+23.5.2,The intermittent barrier,419,398,07_Exotics.ipynb
+23.5.3,Repeated hitting of the barrier,420,399,07_Exotics.ipynb
+23.5.4,Resetting of barrier,420,399,07_Exotics.ipynb
+23.5.5,Outside barrier options,421,400,07_Exotics.ipynb
+23.5.6,Soft barriers,421,400,07_Exotics.ipynb
+23.5.7,Parisian options,421,400,07_Exotics.ipynb
+23.5.8,The emergency exit,421,400,07_Exotics.ipynb
+23.6,First-exit time,421,400,07_Exotics.ipynb
+23.7,Market practice: What volatility should I use?,422,401,07_Exotics.ipynb
+23.8,Hedging barrier options,426,405,07_Exotics.ipynb
+23.9,Slippage costs,427,406,07_Exotics.ipynb
+23.10,Summary,428,407,07_Exotics.ipynb
+24.1,Introduction,438,417,07_Exotics.ipynb
+24.2,Path-dependent quantities represented by an integral,439,418,07_Exotics.ipynb
+24.2.1,Examples,439,418,07_Exotics.ipynb
+24.3,Continuous sampling: The pricing equation,441,420,07_Exotics.ipynb
+24.3.1,Example,441,420,07_Exotics.ipynb
+24.4,Path-dependent quantities represented by an updating rule,442,421,07_Exotics.ipynb
+24.4.1,Examples,442,421,07_Exotics.ipynb
+24.5,Discrete sampling: The pricing equation,443,422,07_Exotics.ipynb
+24.5.1,Examples,444,423,07_Exotics.ipynb
+24.5.2,The algorithm for discrete sampling,446,425,07_Exotics.ipynb
+24.6,Higher dimensions,446,425,07_Exotics.ipynb
+24.7,Pricing via expectations,446,425,07_Exotics.ipynb
+24.8,Early exercise,447,426,07_Exotics.ipynb
+24.9,Summary,447,426,07_Exotics.ipynb
+25.1,Introduction,448,427,07_Exotics.ipynb
+25.2,Payoff types,449,428,07_Exotics.ipynb
+25.3,Types of averaging,449,428,07_Exotics.ipynb
+25.3.1,Arithmetic or geometric,450,429,07_Exotics.ipynb
+25.3.2,Discrete or continuous,450,429,07_Exotics.ipynb
+25.4,Solution methods,450,429,07_Exotics.ipynb
+25.4.1,Monte Carlo simulation,450,429,07_Exotics.ipynb
+25.5,Extending the Black–Scholes equation,451,430,07_Exotics.ipynb
+25.5.1,Continuously sampled averages,451,430,07_Exotics.ipynb
+25.5.2,Discretely sampled averages,453,432,07_Exotics.ipynb
+25.5.3,Exponentially weighted and other averages,456,435,07_Exotics.ipynb
+25.5.4,The Asian tail,458,437,07_Exotics.ipynb
+25.6,Early exercise,458,437,07_Exotics.ipynb
+25.7,Asian options in higher dimensions,458,437,07_Exotics.ipynb
+25.8,Similarity reductions,458,437,07_Exotics.ipynb
+25.8.1,Put-call parity for the European average strike,460,439,07_Exotics.ipynb
+25.9,Closed-form solutions and approximations,461,440,07_Exotics.ipynb
+25.9.1,Kemna and Vorst (1990),461,440,07_Exotics.ipynb
+25.9.2,Turnbull and Wakeman (1991),461,440,07_Exotics.ipynb
+25.9.3,Curran (1992),461,440,07_Exotics.ipynb
+25.9.4,Thompson (2000),461,440,07_Exotics.ipynb
+25.10,Term-structure effects,461,440,07_Exotics.ipynb
+25.10.1,Some results,462,441,07_Exotics.ipynb
+25.11,Some formulae,462,441,07_Exotics.ipynb
+25.12,Summary,463,442,07_Exotics.ipynb
+26.1,Introduction,466,445,07_Exotics.ipynb
+26.2,Types of payoff,466,445,07_Exotics.ipynb
+26.3,Continuous measurement of the maximum,466,445,07_Exotics.ipynb
+26.4,Discrete measurement of the maximum,469,448,07_Exotics.ipynb
+26.5,Similarity reduction,470,449,07_Exotics.ipynb
+26.6,Some formulae,471,450,07_Exotics.ipynb
+26.7,Summary,473,452,07_Exotics.ipynb
+27.1,Introduction,474,453,07_Exotics.ipynb
+27.2,Perfect trader and passport options,474,453,07_Exotics.ipynb
+27.2.1,Similarity solution,476,455,07_Exotics.ipynb
+27.3,Limiting the number of trades,477,456,07_Exotics.ipynb
+27.4,Limiting the time between trades,478,457,07_Exotics.ipynb
+27.5,Non-optimal trading and the benefits to the writer,480,459,07_Exotics.ipynb
+27.6,Summary,480,459,07_Exotics.ipynb
+28.1,Introduction,482,461,07_Exotics.ipynb
+28.2,Forward-start options,482,461,07_Exotics.ipynb
+28.3,Shout options,484,463,07_Exotics.ipynb
+28.4,Capped lookbacks and Asians,485,464,07_Exotics.ipynb
+28.5,Combining path-dependent quantities: The lookback-Asian etc.,486,465,07_Exotics.ipynb
+28.5.1,The maximum of the asset and the average of the asset,486,465,07_Exotics.ipynb
+28.5.2,The average of the asset and the maximum of the average,487,466,07_Exotics.ipynb
+28.5.3,The maximum of the asset and the average of the maximum,488,467,07_Exotics.ipynb
+28.6,The volatility option,488,467,07_Exotics.ipynb
+28.6.1,The continuous-time limit,491,470,07_Exotics.ipynb
+28.6.2,Hedging variance swaps with vanilla options,492,471,07_Exotics.ipynb
+28.7,Correlation swap,493,472,07_Exotics.ipynb
+28.7.1,Dispersion trading,493,472,07_Exotics.ipynb
+28.8,Ladders,493,472,07_Exotics.ipynb
+28.9,Parisian options,495,474,07_Exotics.ipynb
+28.9.1,Examples,497,476,07_Exotics.ipynb
+28.10,Yet more exotics,500,479,07_Exotics.ipynb
+28.11,Summary,500,479,07_Exotics.ipynb
+29.1,Introduction,502,481,07_Exotics.ipynb
+29.2,Contingent premium put,502,481,07_Exotics.ipynb
+29.3,Basket options,504,483,07_Exotics.ipynb
+29.3.1,Simple basket option,504,483,07_Exotics.ipynb
+29.3.2,Basket option with averaging over time,506,485,07_Exotics.ipynb
+29.4,Knockout options,508,487,07_Exotics.ipynb
+29.4.1,Double knockout,508,487,07_Exotics.ipynb
+29.4.2,Instalment knockout,511,490,07_Exotics.ipynb
+29.5,Range notes,515,494,07_Exotics.ipynb
+29.5.1,A really simple range note,516,495,07_Exotics.ipynb
+29.6,Lookbacks,519,498,07_Exotics.ipynb
+29.7,Cliquet option,522,501,07_Exotics.ipynb
+29.7.1,"Path dependency, constant volatility",523,502,07_Exotics.ipynb
+29.8,Passport options,527,506,07_Exotics.ipynb
+29.9,Decomposition of exotics into vanillas,527,506,07_Exotics.ipynb
+30.1,Introduction,530,509,08_Fixed_Income.ipynb
+30.2,Stochastic interest rates,530,509,08_Fixed_Income.ipynb
+30.3,The bond pricing equation for the general model,531,510,08_Fixed_Income.ipynb
+30.4,What is the market price of risk?,533,512,08_Fixed_Income.ipynb
+30.5,"Interpreting the market price of risk, and risk neutrality",534,513,08_Fixed_Income.ipynb
+30.6,Tractable models and solutions of the bond pricing equation,534,513,08_Fixed_Income.ipynb
+30.7,Solution for constant parameters,537,516,08_Fixed_Income.ipynb
+30.8,Named models,538,517,08_Fixed_Income.ipynb
+30.8.1,Vasicek,539,518,08_Fixed_Income.ipynb
+30.8.2,"Cox, Ingersoll & Ross",540,519,08_Fixed_Income.ipynb
+30.8.3,Ho & Lee,542,521,08_Fixed_Income.ipynb
+30.8.4,Hull & White,542,521,08_Fixed_Income.ipynb
+30.9,Equity and FX forwards and futures when rates are stochastic,542,521,08_Fixed_Income.ipynb
+30.9.1,Forward contracts,543,522,08_Fixed_Income.ipynb
+30.9.2,Futures contracts,544,523,08_Fixed_Income.ipynb
+30.9.3,The convexity adjustment,544,523,08_Fixed_Income.ipynb
+30.10,Summary,545,524,08_Fixed_Income.ipynb
+31.1,Introduction,546,525,08_Fixed_Income.ipynb
+31.2,Ho & Lee,546,525,08_Fixed_Income.ipynb
+31.3,The extended Vasicek model of Hull & White,547,526,08_Fixed_Income.ipynb
+31.4,Yield-curve fitting: For and against,548,527,08_Fixed_Income.ipynb
+31.4.1,For,548,527,08_Fixed_Income.ipynb
+31.4.2,Against,549,528,08_Fixed_Income.ipynb
+31.5,Other models,551,530,08_Fixed_Income.ipynb
+31.6,Summary,552,531,08_Fixed_Income.ipynb
+32.1,Introduction,554,533,08_Fixed_Income.ipynb
+32.2,Callable bonds,554,533,08_Fixed_Income.ipynb
+32.3,Bond options,555,534,08_Fixed_Income.ipynb
+32.3.1,Market practice,555,534,08_Fixed_Income.ipynb
+32.4,Caps and floors,557,536,08_Fixed_Income.ipynb
+32.4.1,Cap/floor parity,560,539,08_Fixed_Income.ipynb
+32.4.2,The relationship between a caplet and a bond option,560,539,08_Fixed_Income.ipynb
+32.4.3,Market practice,560,539,08_Fixed_Income.ipynb
+32.4.4,Collars,561,540,08_Fixed_Income.ipynb
+32.4.5,"Step-up swaps, caps and floors",561,540,08_Fixed_Income.ipynb
+32.5,Range notes,561,540,08_Fixed_Income.ipynb
+32.6,"Swaptions, captions and floortions",562,541,08_Fixed_Income.ipynb
+32.6.1,Market practice,562,541,08_Fixed_Income.ipynb
+32.7,Spread options,563,542,08_Fixed_Income.ipynb
+32.8,Index amortizing rate swaps,563,542,08_Fixed_Income.ipynb
+32.8.1,Other features in the index amortizing rate swap,566,545,08_Fixed_Income.ipynb
+32.9,Contracts with embedded decisions,567,546,08_Fixed_Income.ipynb
+32.10,When the interest rate is not the spot rate,568,547,08_Fixed_Income.ipynb
+32.10.1,The relationship between the spot interest rate and other rates,569,548,08_Fixed_Income.ipynb
+32.11,Some examples,569,548,08_Fixed_Income.ipynb
+32.12,More interest rate derivatives,571,550,08_Fixed_Income.ipynb
+32.13,Summary,572,551,08_Fixed_Income.ipynb
+33.1,Introduction,574,553,08_Fixed_Income.ipynb
+33.2,Convertible bond basics,574,553,08_Fixed_Income.ipynb
+33.2.1,What are CBs for?,575,554,08_Fixed_Income.ipynb
+33.2.2,The issuers of CBs,575,554,08_Fixed_Income.ipynb
+33.2.3,Why issue a convertible?,575,554,08_Fixed_Income.ipynb
+33.2.4,Why buy a convertible?,576,555,08_Fixed_Income.ipynb
+33.2.5,Some statistics,576,555,08_Fixed_Income.ipynb
+33.3,Market practice,577,556,08_Fixed_Income.ipynb
+33.4,Converts as options,577,556,08_Fixed_Income.ipynb
+33.5,Pricing CBs with known interest rate,580,559,08_Fixed_Income.ipynb
+33.5.1,Call and put features,582,561,08_Fixed_Income.ipynb
+33.6,Two-factor modeling: Convertible bonds with stochastic interest rate,585,564,08_Fixed_Income.ipynb
+33.7,A special model,588,567,08_Fixed_Income.ipynb
+33.8,Path dependence in convertible bonds,589,568,08_Fixed_Income.ipynb
+33.9,Dilution,589,568,08_Fixed_Income.ipynb
+33.10,Credit risk issues,590,569,08_Fixed_Income.ipynb
+33.11,Summary,591,570,08_Fixed_Income.ipynb
+34.1,Introduction,592,571,08_Fixed_Income.ipynb
+34.2,Individual mortgages,592,571,08_Fixed_Income.ipynb
+34.2.1,Monthly payments in the fixed rate mortgage,593,572,08_Fixed_Income.ipynb
+34.2.2,Prepayment,593,572,08_Fixed_Income.ipynb
+34.3,Mortgage-backed securities,594,573,08_Fixed_Income.ipynb
+34.3.1,The issuers,594,573,08_Fixed_Income.ipynb
+34.4,Modeling prepayment,595,574,08_Fixed_Income.ipynb
+34.4.1,The statistics of repayment,595,574,08_Fixed_Income.ipynb
+34.4.2,The PSA model,596,575,08_Fixed_Income.ipynb
+34.4.3,More realistic models,598,577,08_Fixed_Income.ipynb
+34.5,Valuing MBSs,599,578,08_Fixed_Income.ipynb
+34.6,Summary,600,579,08_Fixed_Income.ipynb
+35.1,Introduction,602,581,09_Curve_Factors.ipynb
+35.2,Theoretical framework for two factors,602,581,09_Curve_Factors.ipynb
+35.2.1,Special case: Modeling a long-term rate,604,583,09_Curve_Factors.ipynb
+35.2.2,Special case: Modeling the spread between the long and the short rate,605,584,09_Curve_Factors.ipynb
+35.3,Popular models,605,584,09_Curve_Factors.ipynb
+35.4,The market price of risk as a random factor,608,587,09_Curve_Factors.ipynb
+35.5,The phase plane in the absence of randomness,608,587,09_Curve_Factors.ipynb
+35.6,The yield curve swap,611,590,09_Curve_Factors.ipynb
+35.7,General multi-factor theory,612,591,09_Curve_Factors.ipynb
+35.7.1,Tractable affine models,612,591,09_Curve_Factors.ipynb
+35.8,Summary,614,593,09_Curve_Factors.ipynb
+36.1,Introduction,616,595,09_Curve_Factors.ipynb
+36.2,Popular one-factor spot-rate models,617,596,09_Curve_Factors.ipynb
+36.3,Implied modeling: One factor,618,597,09_Curve_Factors.ipynb
+36.4,The volatility structure,619,598,09_Curve_Factors.ipynb
+36.5,The drift structure,620,599,09_Curve_Factors.ipynb
+36.6,The slope of the yield curve and the market price of risk,622,601,09_Curve_Factors.ipynb
+36.7,What the slope of the yield curve tells us,625,604,09_Curve_Factors.ipynb
+36.8,Properties of the forward rate curve ‘on average’,626,605,09_Curve_Factors.ipynb
+36.9,Implied modeling: Two factor,627,606,09_Curve_Factors.ipynb
+36.10,Summary,629,608,09_Curve_Factors.ipynb
+37.1,Introduction,630,609,09_Curve_Factors.ipynb
+37.2,The forward rate equation,630,609,09_Curve_Factors.ipynb
+37.3,The spot rate process,632,611,09_Curve_Factors.ipynb
+37.3.1,The non-Markov nature of HJM,632,611,09_Curve_Factors.ipynb
+37.4,The market price of risk,633,612,09_Curve_Factors.ipynb
+37.5,Real and risk neutral,633,612,09_Curve_Factors.ipynb
+37.5.1,The relationship between the risk-neutral forward rate drift and volatility,634,613,09_Curve_Factors.ipynb
+37.6,Pricing derivatives,634,613,09_Curve_Factors.ipynb
+37.7,Simulations,634,613,09_Curve_Factors.ipynb
+37.8,Trees,635,614,09_Curve_Factors.ipynb
+37.9,The Musiela parameterization,635,614,09_Curve_Factors.ipynb
+37.10,Multi-factor HJM,636,615,09_Curve_Factors.ipynb
+37.11,Spreadsheet implementation,636,615,09_Curve_Factors.ipynb
+37.12,A simple one-factor example: Ho & Lee,637,616,09_Curve_Factors.ipynb
+37.13,Principal Component Analysis,638,617,09_Curve_Factors.ipynb
+37.13.1,The power method,640,619,09_Curve_Factors.ipynb
+37.14,Options on equities etc.,641,620,09_Curve_Factors.ipynb
+37.15,Non-infinitesimal short rate,641,620,09_Curve_Factors.ipynb
+37.16,"The Brace, Gatarek and Musiela model",642,621,09_Curve_Factors.ipynb
+37.17,Simulations,644,623,09_Curve_Factors.ipynb
+37.18,PVing the cashflows,645,624,09_Curve_Factors.ipynb
+37.19,Summary,645,624,09_Curve_Factors.ipynb
+38.1,Introduction,648,627,09_Curve_Factors.ipynb
+38.2,Chooser range note,648,627,09_Curve_Factors.ipynb
+38.2.1,Optimal choice of ranges?,648,627,09_Curve_Factors.ipynb
+38.2.2,Pricing,649,628,09_Curve_Factors.ipynb
+38.2.3,Differences between optimal for the writer and the buyer,650,629,09_Curve_Factors.ipynb
+38.3,Index amortizing rate swap,652,631,09_Curve_Factors.ipynb
+38.3.1,Similarity solution,654,633,09_Curve_Factors.ipynb
+38.3.2,The code,654,633,09_Curve_Factors.ipynb
+39.1,Introduction,660,639,10_Credit.ipynb
+39.2,The Merton model: Equity as an option on a company’s assets,661,640,10_Credit.ipynb
+39.2.1,Default before maturity,662,641,10_Credit.ipynb
+39.2.2,Probability of default,662,641,10_Credit.ipynb
+39.2.3,Stochastic interest rates,662,641,10_Credit.ipynb
+39.3,Modeling with measurable parameters and variables,663,642,10_Credit.ipynb
+39.4,Calculating the value of the firm,666,645,10_Credit.ipynb
+39.5,Summary,667,646,10_Credit.ipynb
+40.1,Introduction,670,649,10_Credit.ipynb
+40.2,Risky bonds,670,649,10_Credit.ipynb
+40.3,Modeling the risk of default,671,650,10_Credit.ipynb
+40.4,The Poisson process and the instantaneous risk of default,672,651,10_Credit.ipynb
+40.4.1,A note on hedging,675,654,10_Credit.ipynb
+40.5,Time-dependent intensity and the term structure of default,675,654,10_Credit.ipynb
+40.6,Stochastic risk of default,676,655,10_Credit.ipynb
+40.7,Positive recovery,678,657,10_Credit.ipynb
+40.8,Special cases and yield curve fitting,679,658,10_Credit.ipynb
+40.9,A case study: The Argentine Par bond,679,658,10_Credit.ipynb
+40.10,Hedging the default,682,661,10_Credit.ipynb
+40.11,Is there any information content in the market price?,683,662,10_Credit.ipynb
+40.11.1,Implied hazard rate and duration,683,662,10_Credit.ipynb
+40.12,Credit rating,684,663,10_Credit.ipynb
+40.13,A model for change of credit rating,686,665,10_Credit.ipynb
+40.13.1,The forward equation,687,666,10_Credit.ipynb
+40.13.2,The backward equation,688,667,10_Credit.ipynb
+40.14,The pricing equation,688,667,10_Credit.ipynb
+40.14.1,Constant interest rates,689,668,10_Credit.ipynb
+40.14.2,Stochastic interest rates,689,668,10_Credit.ipynb
+40.15,Credit risk in CBs,689,668,10_Credit.ipynb
+40.15.1,Bankruptcy when stock reaches a critical level,690,669,10_Credit.ipynb
+40.15.2,Incorporating the instantaneous risk of default,690,669,10_Credit.ipynb
+40.16,Modeling liquidity risk,690,669,10_Credit.ipynb
+40.17,Summary,693,672,10_Credit.ipynb
+41.1,Introduction,696,675,10_Credit.ipynb
+41.2,What are Credit Derivatives?,696,675,10_Credit.ipynb
+41.2.1,Uses of credit derivatives: Banks,698,677,10_Credit.ipynb
+41.2.2,Uses of credit derivatives: Investors,698,677,10_Credit.ipynb
+41.2.3,Uses of credit derivatives: Corporates,698,677,10_Credit.ipynb
+41.3,Popular credit derivatives,698,677,10_Credit.ipynb
+41.3.1,Asset swap,699,678,10_Credit.ipynb
+41.3.2,Total return swaps or total rate of return swaps,700,679,10_Credit.ipynb
+41.4,Derivatives triggered by default,701,680,10_Credit.ipynb
+41.4.1,Basic definitions,701,680,10_Credit.ipynb
+41.4.2,What defines a ‘credit event’?,702,681,10_Credit.ipynb
+41.4.3,Credit default swap,702,681,10_Credit.ipynb
+41.4.4,Limited recourse note,703,682,10_Credit.ipynb
+41.4.5,First to default,703,682,10_Credit.ipynb
+41.4.6,nth to default,704,683,10_Credit.ipynb
+41.5,Derivatives of the yield spread,704,683,10_Credit.ipynb
+41.5.1,Default calls and puts,704,683,10_Credit.ipynb
+41.5.2,Exchange options,704,683,10_Credit.ipynb
+41.5.3,Credit spread options,704,683,10_Credit.ipynb
+41.6,Payment on change of rating,705,684,10_Credit.ipynb
+41.7,Using default swaps in CB arbitrage,707,686,10_Credit.ipynb
+41.7.1,Exploiting your credit risk view,707,686,10_Credit.ipynb
+41.8,Term sheets,708,687,10_Credit.ipynb
+41.8.1,Put on credit spread on XYZ bond,708,687,10_Credit.ipynb
+41.8.2,Binary payoff bond,708,687,10_Credit.ipynb
+41.8.3,"Digital spread option, one-year note linked to Venezuelan bond",709,688,10_Credit.ipynb
+41.8.4,Basket credit-linked note,709,688,10_Credit.ipynb
+41.8.5,Asset swap put option on one year ABC 6.65% bonds 10/2006 asset swap,710,689,10_Credit.ipynb
+41.9,Pricing credit derivatives,710,689,10_Credit.ipynb
+41.10,An exchange option,711,690,10_Credit.ipynb
+41.11,Default only when payment is due,713,692,10_Credit.ipynb
+41.11.1,The market’s estimate of default risk,713,692,10_Credit.ipynb
+41.11.2,Hedging,713,692,10_Credit.ipynb
+41.12,Payoff on change of rating,714,693,10_Credit.ipynb
+41.13,Multi-factor derivatives,715,694,10_Credit.ipynb
+41.14,Copulas: Pricing credit derivatives with many underlyings,716,695,10_Credit.ipynb
+41.14.1,The copula function,716,695,10_Credit.ipynb
+41.14.2,The mathematical definition,716,695,10_Credit.ipynb
+41.14.3,Examples of copulas,717,696,10_Credit.ipynb
+41.15,Collateralized Debt Obligations,718,697,10_Credit.ipynb
+41.16,Summary,720,699,10_Credit.ipynb
+42.1,Introduction,722,701,10_Credit.ipynb
+42.2,The RiskMetrics datasets,723,702,10_Credit.ipynb
+42.3,Calculating the parameters the RiskMetrics way,723,702,10_Credit.ipynb
+42.3.1,Estimating volatility,723,702,10_Credit.ipynb
+42.3.2,Correlation,724,703,10_Credit.ipynb
+42.4,The CreditMetrics dataset,726,705,10_Credit.ipynb
+42.4.1,Yield curves,726,705,10_Credit.ipynb
+42.4.2,Spreads,726,705,10_Credit.ipynb
+42.4.3,Transition matrices,727,706,10_Credit.ipynb
+42.4.4,Correlations,727,706,10_Credit.ipynb
+42.5,The CreditMetrics methodology,727,706,10_Credit.ipynb
+42.6,A portfolio of risky bonds,728,707,10_Credit.ipynb
+42.7,CreditMetrics model outputs,729,708,10_Credit.ipynb
+42.8,Summary,729,708,10_Credit.ipynb
+43.1,Introduction,730,709,10_Credit.ipynb
+43.2,Why do banks go broke?,730,709,10_Credit.ipynb
+43.3,Market crashes,731,710,10_Credit.ipynb
+43.4,CrashMetrics,732,711,10_Credit.ipynb
+43.5,CrashMetrics for one stock,732,711,10_Credit.ipynb
+43.6,Portfolio optimization and the Platinum Hedge,734,713,10_Credit.ipynb
+43.6.1,Other ‘cost’ functions,736,715,10_Credit.ipynb
+43.7,The multi-asset/single-index model,736,715,10_Credit.ipynb
+43.7.1,Assuming Taylor series for the moment,741,720,10_Credit.ipynb
+43.8,Portfolio optimization and the Platinum Hedge in the multi-asset model,743,722,10_Credit.ipynb
+43.8.1,The marginal effect of an asset,744,723,10_Credit.ipynb
+43.9,The multi-index model,744,723,10_Credit.ipynb
+43.10,Incorporating time value,745,724,10_Credit.ipynb
+43.11,Margin calls and margin hedging,746,725,10_Credit.ipynb
+43.11.1,What is margin?,746,725,10_Credit.ipynb
+43.11.2,Modeling margin,746,725,10_Credit.ipynb
+43.11.3,The single-index model,748,727,10_Credit.ipynb
+43.12,Counterparty risk,748,727,10_Credit.ipynb
+43.13,Simple extensions to CrashMetrics,748,727,10_Credit.ipynb
+43.14,The CrashMetrics Index (CMI),749,728,10_Credit.ipynb
+43.15,Summary,750,729,10_Credit.ipynb
+44.1,Introduction,752,731,10_Credit.ipynb
+44.2,Orange County,752,731,10_Credit.ipynb
+44.3,Proctor and Gamble,754,733,10_Credit.ipynb
+44.4,Metallgesellschaft,756,735,10_Credit.ipynb
+44.4.1,Basis risk,757,736,10_Credit.ipynb
+44.5,Gibson Greetings,758,737,10_Credit.ipynb
+44.6,Barings,760,739,10_Credit.ipynb
+44.7,Long-Term Capital Management,761,740,10_Credit.ipynb
+44.8,Summary,765,744,10_Credit.ipynb
+45.1,Introduction,770,749,11_Hedge_Costs.ipynb
+45.2,Warning: Modeling as it is currently practiced,771,750,11_Hedge_Costs.ipynb
+45.2.1,"Models, a personal view",772,751,11_Hedge_Costs.ipynb
+45.2.2,The find-and-replace school of mathematical modeling,772,751,11_Hedge_Costs.ipynb
+45.3,Summary,774,753,11_Hedge_Costs.ipynb
+46.1,Introduction,776,755,11_Hedge_Costs.ipynb
+46.2,Discrete hedging,777,756,11_Hedge_Costs.ipynb
+46.3,Transaction costs,777,756,11_Hedge_Costs.ipynb
+46.4,Overview of volatility modeling,777,756,11_Hedge_Costs.ipynb
+46.5,Deterministic volatility surfaces,777,756,11_Hedge_Costs.ipynb
+46.6,Stochastic volatility,778,757,11_Hedge_Costs.ipynb
+46.7,Uncertain parameters,778,757,11_Hedge_Costs.ipynb
+46.8,Empirical analysis of volatility,779,758,11_Hedge_Costs.ipynb
+46.9,Stochastic volatility and mean-variance analysis,779,758,11_Hedge_Costs.ipynb
+46.10,Asymptotic analysis of volatility,779,758,11_Hedge_Costs.ipynb
+46.11,Jump diffusion,779,758,11_Hedge_Costs.ipynb
+46.12,Crash modeling,780,759,11_Hedge_Costs.ipynb
+46.13,Speculating with options,780,759,11_Hedge_Costs.ipynb
+46.14,Optimal static hedging,780,759,11_Hedge_Costs.ipynb
+46.15,The feedback effect of hedging in illiquid markets,781,760,11_Hedge_Costs.ipynb
+46.16,Utility theory,782,761,11_Hedge_Costs.ipynb
+46.17,More about American options and related matters,782,761,11_Hedge_Costs.ipynb
+46.18,Advanced dividend modeling,782,761,11_Hedge_Costs.ipynb
+46.19,Serial autocorrelation in returns,782,761,11_Hedge_Costs.ipynb
+46.20,Summary,783,762,11_Hedge_Costs.ipynb
+47.1,Introduction,784,763,11_Hedge_Costs.ipynb
+47.2,Motivating example: The trinomial model,784,763,11_Hedge_Costs.ipynb
+47.3,A model for a discretely hedged position,785,764,11_Hedge_Costs.ipynb
+47.4,A higher-order analysis,788,767,11_Hedge_Costs.ipynb
+47.4.1,Choosing the best delta,789,768,11_Hedge_Costs.ipynb
+47.4.2,The hedging error,790,769,11_Hedge_Costs.ipynb
+47.4.3,Observations about the hedging error,793,772,11_Hedge_Costs.ipynb
+47.4.4,Pricing the option,793,772,11_Hedge_Costs.ipynb
+47.4.5,The adjusted delta and option value,794,773,11_Hedge_Costs.ipynb
+47.5,The real distribution of returns and the hedging error,795,774,11_Hedge_Costs.ipynb
+47.6,Total hedging error for the real distribution of returns,797,776,11_Hedge_Costs.ipynb
+47.7,Which models allow perfect delta hedging,798,777,11_Hedge_Costs.ipynb
+47.8,Summary,798,777,11_Hedge_Costs.ipynb
+48.1,Introduction,804,783,11_Hedge_Costs.ipynb
+48.2,The effect of costs,804,783,11_Hedge_Costs.ipynb
+48.3,The model of Leland (1985),805,784,11_Hedge_Costs.ipynb
+48.4,"The model of Hoggard, Whalley & Wilmott (1992)",806,785,11_Hedge_Costs.ipynb
+48.5,Non-single-signed gamma,811,790,11_Hedge_Costs.ipynb
+48.6,The marginal effect of transaction costs,813,792,11_Hedge_Costs.ipynb
+48.7,Other cost structures,814,793,11_Hedge_Costs.ipynb
+48.8,Hedging to a bandwidth: The model of Whalley & Wilmott (1993) and Henrotte (1993),814,793,11_Hedge_Costs.ipynb
+48.9,Utility-based models,815,794,11_Hedge_Costs.ipynb
+48.9.1,The model of Hodges & Neuberger (1989),815,794,11_Hedge_Costs.ipynb
+48.9.2,"The model of Davis, Panas & Zariphopoulou (1993)",816,795,11_Hedge_Costs.ipynb
+48.9.3,The asymptotic analysis of Whalley & Wilmott (1993),816,795,11_Hedge_Costs.ipynb
+48.9.4,Arbitrary cost structure,817,796,11_Hedge_Costs.ipynb
+48.10,Interpretation of the models,818,797,11_Hedge_Costs.ipynb
+48.10.1,Nonlinearity,818,797,11_Hedge_Costs.ipynb
+48.10.2,Negative option prices,819,798,11_Hedge_Costs.ipynb
+48.10.3,Existence of solutions,819,798,11_Hedge_Costs.ipynb
+48.11,Non-normal returns,821,800,11_Hedge_Costs.ipynb
+48.12,Empirical testing,821,800,11_Hedge_Costs.ipynb
+48.12.1,Black–Scholes and Leland hedging,822,801,11_Hedge_Costs.ipynb
+48.12.2,Market movement or delta-tolerance strategy,823,802,11_Hedge_Costs.ipynb
+48.12.3,The utility strategy,825,804,11_Hedge_Costs.ipynb
+48.12.4,Using the real data,827,806,11_Hedge_Costs.ipynb
+48.12.5,And the winner is. . .,827,806,11_Hedge_Costs.ipynb
+48.13,Transaction costs and discrete hedging put together,828,807,11_Hedge_Costs.ipynb
+48.14,Summary,829,808,11_Hedge_Costs.ipynb
+49.1,Introduction,834,813,12_Volatility.ipynb
+49.2,The different types of volatility,834,813,12_Volatility.ipynb
+49.2.1,Actual volatility,835,814,12_Volatility.ipynb
+49.2.2,Historical or realized volatility,835,814,12_Volatility.ipynb
+49.2.3,Implied volatility,835,814,12_Volatility.ipynb
+49.2.4,Forward volatility,835,814,12_Volatility.ipynb
+49.3,Volatility estimation by statistical means,836,815,12_Volatility.ipynb
+49.3.1,The simplest volatility estimate: Constant volatility/moving window,836,815,12_Volatility.ipynb
+49.3.2,Incorporating mean reversion,836,815,12_Volatility.ipynb
+49.3.3,Exponentially weighted moving average,837,816,12_Volatility.ipynb
+49.3.4,A simple GARCH model,837,816,12_Volatility.ipynb
+49.3.5,Expected future volatility,837,816,12_Volatility.ipynb
+49.3.6,Beyond close-close estimators: Range-based estimation of volatility,839,818,12_Volatility.ipynb
+49.4,Maximum likelihood estimation,841,820,12_Volatility.ipynb
+49.4.1,A simple motivating example: Taxi numbers,841,820,12_Volatility.ipynb
+49.4.2,Three hats,842,821,12_Volatility.ipynb
+49.4.3,The maths behind this: Find the standard deviation,843,822,12_Volatility.ipynb
+49.4.4,Quants’ salaries,844,823,12_Volatility.ipynb
+49.5,Skews and smiles,845,824,12_Volatility.ipynb
+49.5.1,Sensitivity of the straddle to skews and smiles,845,824,12_Volatility.ipynb
+49.5.2,Sensitivity of the risk reversal to skews and smiles,845,824,12_Volatility.ipynb
+49.6,Different approaches to modeling volatility,847,826,12_Volatility.ipynb
+49.6.1,To calibrate or not?,847,826,12_Volatility.ipynb
+49.6.2,Deterministic volatility surfaces,847,826,12_Volatility.ipynb
+49.6.3,Stochastic volatility,848,827,12_Volatility.ipynb
+49.6.4,Uncertain parameters,849,828,12_Volatility.ipynb
+49.6.5,Empirical analysis of volatility,849,828,12_Volatility.ipynb
+49.6.6,Static hedging,849,828,12_Volatility.ipynb
+49.6.7,Stochastic volatility and mean-variance analysis,850,829,12_Volatility.ipynb
+49.6.8,Asymptotic analysis of volatility,850,829,12_Volatility.ipynb
+49.6.9,Volatility case study: The cliquet option,850,829,12_Volatility.ipynb
+49.7,The choices of volatility models,851,830,12_Volatility.ipynb
+49.8,Summary,851,830,12_Volatility.ipynb
+50.1,Introduction,854,833,12_Volatility.ipynb
+50.2,Implied volatility,854,833,12_Volatility.ipynb
+50.3,Time-dependent volatility,856,835,12_Volatility.ipynb
+50.4,Volatility smiles and skews,860,839,12_Volatility.ipynb
+50.5,Volatility surfaces,861,840,12_Volatility.ipynb
+50.6,Backing out the local volatility surface from European call option prices,862,841,12_Volatility.ipynb
+50.7,A simple volatility surface parameterization,866,845,12_Volatility.ipynb
+50.8,An approximate solution,867,846,12_Volatility.ipynb
+50.9,Volatility information contained in an at-the-money straddle,867,846,12_Volatility.ipynb
+50.10,Volatility information contained in a risk-reversal,868,847,12_Volatility.ipynb
+50.11,Time dependence,869,848,12_Volatility.ipynb
+50.12,A market convention,869,848,12_Volatility.ipynb
+50.13,How do I use the local volatility surface?,870,849,12_Volatility.ipynb
+50.14,Summary,870,849,12_Volatility.ipynb
+51.1,Introduction,874,853,12_Volatility.ipynb
+51.2,Random volatility,874,853,12_Volatility.ipynb
+51.3,A stochastic differential equation for volatility,875,854,12_Volatility.ipynb
+51.4,The pricing equation,876,855,12_Volatility.ipynb
+51.5,The market price of volatility risk,877,856,12_Volatility.ipynb
+51.5.1,Aside: The market price of risk for traded assets,878,857,12_Volatility.ipynb
+51.6,The value as an expectation,879,858,12_Volatility.ipynb
+51.7,An example,879,858,12_Volatility.ipynb
+51.8,Choosing the model,881,860,12_Volatility.ipynb
+51.9,Named/popular models,881,860,12_Volatility.ipynb
+51.9.1,The Heston model,883,862,12_Volatility.ipynb
+51.9.2,The REGARCH model and its diffusion limit,883,862,12_Volatility.ipynb
+51.10,A note on biases,885,864,12_Volatility.ipynb
+51.11,Stochastic implied volatility: The model of Schönbucher,886,865,12_Volatility.ipynb
+51.12,Summary,887,866,12_Volatility.ipynb
+52.1,Introduction,890,869,12_Volatility.ipynb
+52.2,Best and worst cases,892,871,12_Volatility.ipynb
+52.2.1,"Uncertain volatility: The model of Avellaneda, Levy & Parás (1995) and Lyons (1995)",893,872,12_Volatility.ipynb
+52.2.2,Example: An up-and-out call,894,873,12_Volatility.ipynb
+52.2.3,Uncertain interest rate,898,877,12_Volatility.ipynb
+52.2.4,Uncertain dividends,898,877,12_Volatility.ipynb
+52.3,Uncertain correlation,900,879,12_Volatility.ipynb
+52.4,Nonlinearity,900,879,12_Volatility.ipynb
+52.5,Summary,901,880,12_Volatility.ipynb
+53.1,Introduction,902,881,12_Volatility.ipynb
+53.2,Stochastic volatility and uncertain parameters revisited,902,881,12_Volatility.ipynb
+53.3,Deriving an empirical stochastic volatility model,903,882,12_Volatility.ipynb
+53.4,Estimating the volatility of volatility,904,883,12_Volatility.ipynb
+53.5,Estimating the drift of volatility,905,884,12_Volatility.ipynb
+53.6,Out-of-sample results,907,886,12_Volatility.ipynb
+53.7,How to use the model,907,886,12_Volatility.ipynb
+53.7.1,Option pricing with stochastic volatility,907,886,12_Volatility.ipynb
+53.7.2,The time evolution of stochastic volatility,908,887,12_Volatility.ipynb
+53.7.3,"Stochastic volatility, certainty bands and confidence limits",908,887,12_Volatility.ipynb
+53.8,Summary,909,888,12_Volatility.ipynb
+54.1,Introduction,910,889,12_Volatility.ipynb
+54.2,The model for the asset and its volatility,910,889,12_Volatility.ipynb
+54.3,Analysis of the mean,911,890,12_Volatility.ipynb
+54.4,Analysis of the variance,911,890,12_Volatility.ipynb
+54.5,Choosing delta to minimize the variance,912,891,12_Volatility.ipynb
+54.6,The mean and variance equations,912,891,12_Volatility.ipynb
+54.7,How to interpret and use the mean and variance,913,892,12_Volatility.ipynb
+54.8,Static hedging and portfolio optimization,915,894,12_Volatility.ipynb
+54.9,Example: Valuing and hedging an up-and-out call,915,894,12_Volatility.ipynb
+54.10,Static hedging,917,896,12_Volatility.ipynb
+54.11,Other definitions of ‘value’,919,898,12_Volatility.ipynb
+54.12,Summary,919,898,12_Volatility.ipynb
+55.1,Introduction,922,901,12_Volatility.ipynb
+55.2,Fast mean reversion and high volatility of volatility,922,901,12_Volatility.ipynb
+55.3,Conditions on the models,924,903,12_Volatility.ipynb
+55.4,Examples of models,925,904,12_Volatility.ipynb
+55.4.1,Scott’s model,925,904,12_Volatility.ipynb
+55.4.2,The Heston/Ball–Roma model,925,904,12_Volatility.ipynb
+55.5,Notation,926,905,12_Volatility.ipynb
+55.6,Asymptotic analysis,927,906,12_Volatility.ipynb
+55.7,Vanilla options: Asymptotics for values,929,908,12_Volatility.ipynb
+55.8,Vanilla options: Implied volatilities,931,910,12_Volatility.ipynb
+55.9,Summary,934,913,12_Volatility.ipynb
+56.1,Introduction,936,915,12_Volatility.ipynb
+56.2,The subtle nature of the cliquet option,936,915,12_Volatility.ipynb
+56.3,"Path dependency, constant volatility",938,917,12_Volatility.ipynb
+56.4,Results,939,918,12_Volatility.ipynb
+56.4.1,Constant volatility,940,919,12_Volatility.ipynb
+56.4.2,Uncertain volatility,940,919,12_Volatility.ipynb
+56.5,"Code: Cliquet with uncertain volatility, in similarity variables",944,923,12_Volatility.ipynb
+56.6,Summary,947,926,12_Volatility.ipynb
+57.1,Introduction,948,927,13_Jumps.ipynb
+57.2,Evidence for jumps,948,927,13_Jumps.ipynb
+57.3,Poisson processes,952,931,13_Jumps.ipynb
+57.4,Hedging when there are jumps,953,932,13_Jumps.ipynb
+57.5,Hedging the diffusion,954,933,13_Jumps.ipynb
+57.6,Hedging the jumps,955,934,13_Jumps.ipynb
+57.7,Hedging the jumps and risk neutrality,956,935,13_Jumps.ipynb
+57.8,The downside of jump-diffusion models,956,935,13_Jumps.ipynb
+57.9,Jump volatility,957,936,13_Jumps.ipynb
+57.10,Jump volatility with deterministic decay,958,937,13_Jumps.ipynb
+57.11,Summary,958,937,13_Jumps.ipynb
+58.1,Introduction,960,939,13_Jumps.ipynb
+58.2,Value at risk,960,939,13_Jumps.ipynb
+58.3,A simple example: The hedged call,961,940,13_Jumps.ipynb
+58.4,A mathematical model for a crash,962,941,13_Jumps.ipynb
+58.4.1,Case I: Black–Scholes Hedging,964,943,13_Jumps.ipynb
+58.4.2,Case II: Crash Hedging,965,944,13_Jumps.ipynb
+58.5,An example,966,945,13_Jumps.ipynb
+58.6,Optimal static hedging: VaR reduction,967,946,13_Jumps.ipynb
+58.7,Continuous-time limit,968,947,13_Jumps.ipynb
+58.8,A range for the crash,969,948,13_Jumps.ipynb
+58.9,Multiple crashes,969,948,13_Jumps.ipynb
+58.9.1,Limiting the total number of crashes,969,948,13_Jumps.ipynb
+58.9.2,Limiting the frequency of crashes,970,949,13_Jumps.ipynb
+58.10,Crashes in a multi-asset world,970,949,13_Jumps.ipynb
+58.11,Fixed and floating exchange rates,971,950,13_Jumps.ipynb
+58.12,Summary,972,951,13_Jumps.ipynb
+59.1,Introduction,974,953,13_Jumps.ipynb
+59.2,A simple model for the value of an option to a speculator,975,954,13_Jumps.ipynb
+59.2.1,The present value of expected payoff,975,954,13_Jumps.ipynb
+59.2.2,Standard deviation,976,955,13_Jumps.ipynb
+59.3,More sophisticated models for the return on an asset,978,957,13_Jumps.ipynb
+59.3.1,Diffusive drift,980,959,13_Jumps.ipynb
+59.3.2,Jump drift,980,959,13_Jumps.ipynb
+59.4,Early closing,983,962,13_Jumps.ipynb
+59.5,To hedge or not to hedge?,986,965,13_Jumps.ipynb
+59.6,Other issues,988,967,13_Jumps.ipynb
+59.7,Summary,988,967,13_Jumps.ipynb
+60.1,Introduction,990,969,13_Jumps.ipynb
+60.2,Static replicating portfolio,990,969,13_Jumps.ipynb
+60.3,Matching a ‘target’ contract,991,970,13_Jumps.ipynb
+60.4,Vega matching,992,971,13_Jumps.ipynb
+60.5,Static hedging: Non-linear governing equation,993,972,13_Jumps.ipynb
+60.6,Non-linear equations,994,973,13_Jumps.ipynb
+60.7,Pricing with a non-linear equation,994,973,13_Jumps.ipynb
+60.7.1,"Example: Non-linear model, unhedged",994,973,13_Jumps.ipynb
+60.7.2,Static hedging: A first attempt,995,974,13_Jumps.ipynb
+60.7.3,Static hedging: The best hedge,997,976,13_Jumps.ipynb
+60.8,Optimal static hedging: The theory,997,976,13_Jumps.ipynb
+60.9,Calibration?,999,978,13_Jumps.ipynb
+60.10,"Hedging path-dependent options with vanilla options, non-linear models",999,978,13_Jumps.ipynb
+60.10.1,American options,1000,979,13_Jumps.ipynb
+60.10.2,Barrier options,1000,979,13_Jumps.ipynb
+60.10.3,Pricing and optimally hedging a portfolio of barrier options,1001,980,13_Jumps.ipynb
+60.11,The mathematics of optimization,1002,981,13_Jumps.ipynb
+60.11.1,Downhill simplex method,1003,982,13_Jumps.ipynb
+60.11.2,Simulated annealing,1007,986,13_Jumps.ipynb
+60.12,Summary,1007,986,13_Jumps.ipynb
+61.1,Introduction,1010,989,13_Jumps.ipynb
+61.2,The trading strategy for option replication,1011,990,13_Jumps.ipynb
+61.3,The excess demand function,1012,991,13_Jumps.ipynb
+61.4,Incorporating the trading strategy,1012,991,13_Jumps.ipynb
+61.5,The influence of replication,1014,993,13_Jumps.ipynb
+61.6,The forward equation,1017,996,13_Jumps.ipynb
+61.6.1,The boundaries,1018,997,13_Jumps.ipynb
+61.7,Numerical results,1019,998,13_Jumps.ipynb
+61.7.1,Time-independent trading strategy,1020,999,13_Jumps.ipynb
+61.7.2,Put replication trading,1022,1001,13_Jumps.ipynb
+61.8,Attraction and repulsion,1023,1002,13_Jumps.ipynb
+61.9,Summary,1023,1002,13_Jumps.ipynb
+62.1,Introduction,1026,1005,14_Allocation.ipynb
+62.2,Ranking events,1026,1005,14_Allocation.ipynb
+62.3,The utility function,1028,1007,14_Allocation.ipynb
+62.4,Risk aversion,1028,1007,14_Allocation.ipynb
+62.5,Special utility functions,1028,1007,14_Allocation.ipynb
+62.6,Certainty equivalent wealth,1029,1008,14_Allocation.ipynb
+62.7,Maximization of expected utility,1031,1010,14_Allocation.ipynb
+62.7.1,Ordinal and cardinal utility,1032,1011,14_Allocation.ipynb
+62.8,Summary,1032,1011,14_Allocation.ipynb
+63.1,Introduction,1034,1013,14_Allocation.ipynb
+63.2,What Derivatives Week published,1035,1014,14_Allocation.ipynb
+63.3,Hold these thoughts,1036,1015,14_Allocation.ipynb
+63.4,Change of notation,1036,1015,14_Allocation.ipynb
+63.5,"And finally, the paper . . .",1036,1015,14_Allocation.ipynb
+63.6,Introduction,1037,1016,14_Allocation.ipynb
+63.7,Preliminary: Pricing and Hedging,1039,1018,14_Allocation.ipynb
+63.8,Utility-Maximizing Exercise Time,1040,1019,14_Allocation.ipynb
+63.8.1,Constant absolute risk aversion,1043,1022,14_Allocation.ipynb
+63.8.2,Hyperbolic absolute risk aversion,1043,1022,14_Allocation.ipynb
+63.8.3,The expected return,1044,1023,14_Allocation.ipynb
+63.9,Profit from Selling American Options,1044,1023,14_Allocation.ipynb
+63.10,Concluding Remarks,1047,1026,14_Allocation.ipynb
+63.11,Who wins and who loses?,1048,1027,14_Allocation.ipynb
+63.12,FAQ,1050,1029,14_Allocation.ipynb
+63.13,Another situation where the same idea applies: Passport options,1050,1029,14_Allocation.ipynb
+63.13.1,Recap,1051,1030,14_Allocation.ipynb
+63.13.2,Utility maximization in the passport option,1051,1030,14_Allocation.ipynb
+63.14,Summary,1054,1033,14_Allocation.ipynb
+64.1,Introduction,1056,1035,14_Allocation.ipynb
+64.2,Why do we need dividend models?,1056,1035,14_Allocation.ipynb
+64.3,Effects of dividends on asset prices,1058,1037,14_Allocation.ipynb
+64.3.1,Market frictions,1059,1038,14_Allocation.ipynb
+64.3.2,Term structure of dividends,1059,1038,14_Allocation.ipynb
+64.4,Stochastic dividends,1061,1040,14_Allocation.ipynb
+64.5,Poisson jumps,1061,1040,14_Allocation.ipynb
+64.6,Uncertainty in dividend amount and timing,1061,1040,14_Allocation.ipynb
+64.7,Summary,1064,1043,14_Allocation.ipynb
+65.1,Introduction,1066,1045,14_Allocation.ipynb
+65.2,Evidence,1066,1045,14_Allocation.ipynb
+65.3,The Telegraph equation,1068,1047,14_Allocation.ipynb
+65.4,Pricing and hedging derivatives,1070,1049,14_Allocation.ipynb
+65.5,Summary,1071,1050,14_Allocation.ipynb
+66.1,Introduction,1072,1051,14_Allocation.ipynb
+66.2,One risk-free and one risky asset,1072,1051,14_Allocation.ipynb
+66.2.1,The wealth process,1073,1052,14_Allocation.ipynb
+66.2.2,Maximizing expected utility,1073,1052,14_Allocation.ipynb
+66.2.3,Stochastic control and the Bellman equation,1074,1053,14_Allocation.ipynb
+66.2.4,Constant relative risk aversion,1075,1054,14_Allocation.ipynb
+66.2.5,Constant absolute risk aversion,1076,1055,14_Allocation.ipynb
+66.3,Many assets,1077,1056,14_Allocation.ipynb
+66.4,Maximizing long-term growth,1078,1057,14_Allocation.ipynb
+66.5,A brief look at transaction costs,1079,1058,14_Allocation.ipynb
+66.6,Summary,1081,1060,14_Allocation.ipynb
+67.1,Introduction,1082,1061,14_Allocation.ipynb
+67.2,Optimal Portfolios under the Threat of a Crash: The single stock case,1083,1062,14_Allocation.ipynb
+67.3,Maximizing Growth Rate under the Threat of a Crash: n stocks,1091,1070,14_Allocation.ipynb
+67.4,Maximizing Growth Rate under the Threat of a Crash: An arbitrary number of crashes and other refinements,1094,1073,14_Allocation.ipynb
+67.4.1,Arbitrary upper bound for the number of crashes,1094,1073,14_Allocation.ipynb
+67.4.2,Changing volatility after a crash,1096,1075,14_Allocation.ipynb
+67.4.3,Further possible refinements,1096,1075,14_Allocation.ipynb
+67.5,Summary,1096,1075,14_Allocation.ipynb
+68.1,Introduction,1098,1077,15_Rate_Bounds.ipynb
+68.2,What do I want from an interest rate model?,1099,1078,15_Rate_Bounds.ipynb
+68.3,A non-probabilistic model for the behavior of the short-term interest rate,1099,1078,15_Rate_Bounds.ipynb
+68.4,Worst-case scenarios and a non-linear equation,1100,1079,15_Rate_Bounds.ipynb
+68.4.1,Let’s see that again in slow motion,1101,1080,15_Rate_Bounds.ipynb
+68.5,Examples of hedging: Spreads for prices,1103,1082,15_Rate_Bounds.ipynb
+68.5.1,Hedging with one instrument,1104,1083,15_Rate_Bounds.ipynb
+68.5.2,Hedging with multiple instruments,1106,1085,15_Rate_Bounds.ipynb
+68.6,Generating the ‘Yield Envelope’,1108,1087,15_Rate_Bounds.ipynb
+68.7,Swaps,1112,1091,15_Rate_Bounds.ipynb
+68.8,Caps and floors,1115,1094,15_Rate_Bounds.ipynb
+68.9,Applications of the model,1116,1095,15_Rate_Bounds.ipynb
+68.9.1,Identifying arbitrage opportunities,1116,1095,15_Rate_Bounds.ipynb
+68.9.2,Establishing prices for the market maker,1117,1096,15_Rate_Bounds.ipynb
+68.9.3,Static hedging to reduce interest rate risk,1117,1096,15_Rate_Bounds.ipynb
+68.9.4,Risk management: A measure of absolute loss,1117,1096,15_Rate_Bounds.ipynb
+68.9.5,A remark on the validity of the model,1117,1096,15_Rate_Bounds.ipynb
+68.10,Summary,1118,1097,15_Rate_Bounds.ipynb
+69.1,Introduction,1120,1099,15_Rate_Bounds.ipynb
+69.2,A real portfolio,1120,1099,15_Rate_Bounds.ipynb
+69.3,Bond options,1124,1103,15_Rate_Bounds.ipynb
+69.3.1,Pricing the European option on a zero-coupon bond,1124,1103,15_Rate_Bounds.ipynb
+69.3.2,Pricing and hedging American options,1126,1105,15_Rate_Bounds.ipynb
+69.4,Contracts with embedded decisions,1129,1108,15_Rate_Bounds.ipynb
+69.5,The index amortizing rate swap,1131,1110,15_Rate_Bounds.ipynb
+69.6,Convertible bonds,1135,1114,15_Rate_Bounds.ipynb
+69.7,Summary,1137,1116,15_Rate_Bounds.ipynb
+70.1,Introduction,1138,1117,15_Rate_Bounds.ipynb
+70.2,Fitting forward rates,1138,1117,15_Rate_Bounds.ipynb
+70.3,Economic cycles,1139,1118,15_Rate_Bounds.ipynb
+70.4,Interest rate bands,1140,1119,15_Rate_Bounds.ipynb
+70.4.1,Estimating ε from past data,1141,1120,15_Rate_Bounds.ipynb
+70.5,Crash modeling,1143,1122,15_Rate_Bounds.ipynb
+70.5.1,A maximum number of crashes,1143,1122,15_Rate_Bounds.ipynb
+70.5.2,A maximum frequency of crashes,1145,1124,15_Rate_Bounds.ipynb
+70.5.3,Estimating ε from past data,1146,1125,15_Rate_Bounds.ipynb
+70.6,Liquidity,1147,1126,15_Rate_Bounds.ipynb
+70.7,Summary,1149,1128,15_Rate_Bounds.ipynb
+71.1,Introduction,1150,1129,16_Special_Cases.ipynb
+71.2,Inflation-linked products,1150,1129,16_Special_Cases.ipynb
+71.2.1,Bonds,1150,1129,16_Special_Cases.ipynb
+71.2.2,Inflation caps and floors,1150,1129,16_Special_Cases.ipynb
+71.2.3,Swaps,1151,1130,16_Special_Cases.ipynb
+71.2.4,Barriers,1151,1130,16_Special_Cases.ipynb
+71.3,"Pricing, first thoughts",1151,1130,16_Special_Cases.ipynb
+71.4,What the data tell us,1152,1131,16_Special_Cases.ipynb
+71.5,"Pricing, second thoughts",1152,1131,16_Special_Cases.ipynb
+71.6,Analyzing the data,1154,1133,16_Special_Cases.ipynb
+71.7,Can we model inflation independently of interest rates?,1156,1135,16_Special_Cases.ipynb
+71.8,Calibration and market price of risk,1159,1138,16_Special_Cases.ipynb
+71.9,Non-linear pricing methods,1159,1138,16_Special_Cases.ipynb
+71.10,Summary,1160,1139,16_Special_Cases.ipynb
+72.1,Introduction,1162,1141,16_Special_Cases.ipynb
+72.2,The energy market,1162,1141,16_Special_Cases.ipynb
+72.3,What’s so special about the energy markets?,1163,1142,16_Special_Cases.ipynb
+72.4,Why can’t we apply Black–Scholes theory to energy derivatives?,1166,1145,16_Special_Cases.ipynb
+72.5,The convenience yield,1167,1146,16_Special_Cases.ipynb
+72.6,The Pilopović two-factor model,1167,1146,16_Special_Cases.ipynb
+72.6.1,Fitting,1169,1148,16_Special_Cases.ipynb
+72.7,Energy derivatives,1169,1148,16_Special_Cases.ipynb
+72.7.1,One-day options,1169,1148,16_Special_Cases.ipynb
+72.7.2,Asian options,1169,1148,16_Special_Cases.ipynb
+72.7.3,Caps and floors,1170,1149,16_Special_Cases.ipynb
+72.7.4,Cheapest to deliver,1170,1149,16_Special_Cases.ipynb
+72.7.5,Basis spreads,1170,1149,16_Special_Cases.ipynb
+72.7.6,Swing options,1171,1150,16_Special_Cases.ipynb
+72.7.7,Spread options,1171,1150,16_Special_Cases.ipynb
+72.8,Summary,1171,1150,16_Special_Cases.ipynb
+73.1,Introduction,1172,1151,16_Special_Cases.ipynb
+73.2,Financial options and Real options,1172,1151,16_Special_Cases.ipynb
+73.3,An introductory example: Abandonment of a machine,1173,1152,16_Special_Cases.ipynb
+73.4,Optimal investment: Simple example #2,1174,1153,16_Special_Cases.ipynb
+73.5,"Temporary suspension of the project, costless",1175,1154,16_Special_Cases.ipynb
+73.6,"Temporary suspension of the project, costly",1176,1155,16_Special_Cases.ipynb
+73.7,Sequential and incremental investment,1176,1155,16_Special_Cases.ipynb
+73.8,Ashanti: Gold mine case study,1178,1157,16_Special_Cases.ipynb
+73.9,Summary,1180,1159,16_Special_Cases.ipynb
+74.1,Introduction,1182,1161,16_Special_Cases.ipynb
+74.2,Life expectancy,1182,1161,16_Special_Cases.ipynb
+74.2.1,Sex,1184,1163,16_Special_Cases.ipynb
+74.2.2,Health,1184,1163,16_Special_Cases.ipynb
+74.3,Actuarial tables,1184,1163,16_Special_Cases.ipynb
+74.4,Death seen as default,1184,1163,16_Special_Cases.ipynb
+74.5,Pricing a single policy,1187,1166,16_Special_Cases.ipynb
+74.5.1,Internal rate of return,1189,1168,16_Special_Cases.ipynb
+74.6,Pricing portfolios,1191,1170,16_Special_Cases.ipynb
+74.6.1,Extension risk,1193,1172,16_Special_Cases.ipynb
+74.7,Summary,1194,1173,16_Special_Cases.ipynb
+75.1,Introduction,1196,1175,16_Special_Cases.ipynb
+75.2,One bonus period,1196,1175,16_Special_Cases.ipynb
+75.2.1,Bonus depending on the Sharpe ratio,1196,1175,16_Special_Cases.ipynb
+75.2.2,Numerical results,1198,1177,16_Special_Cases.ipynb
+75.3,The skill factor,1201,1180,16_Special_Cases.ipynb
+75.4,Putting skill into the equation,1205,1184,16_Special_Cases.ipynb
+75.4.1,Example,1206,1185,16_Special_Cases.ipynb
+75.5,Summary,1207,1186,16_Special_Cases.ipynb
+76.1,Introduction,1212,1191,17_Grids.ipynb
+76.2,Finite-difference methods,1212,1191,17_Grids.ipynb
+76.2.1,Efficiency,1214,1193,17_Grids.ipynb
+76.2.2,Program of study,1214,1193,17_Grids.ipynb
+76.3,Monte Carlo methods,1215,1194,17_Grids.ipynb
+76.3.1,Efficiency,1216,1195,17_Grids.ipynb
+76.3.2,Program of study,1216,1195,17_Grids.ipynb
+76.4,Numerical integration,1216,1195,17_Grids.ipynb
+76.4.1,Efficiency,1217,1196,17_Grids.ipynb
+76.4.2,Program of study,1217,1196,17_Grids.ipynb
+76.5,Summary,1217,1196,17_Grids.ipynb
+77.1,Introduction,1220,1199,17_Grids.ipynb
+77.2,Overview,1221,1200,17_Grids.ipynb
+77.3,Grids,1221,1200,17_Grids.ipynb
+77.4,Differentiation using the grid,1223,1202,17_Grids.ipynb
+77.5,Approximating θ,1223,1202,17_Grids.ipynb
+77.6,Approximating delta,1224,1203,17_Grids.ipynb
+77.6.1,One-sided differences,1226,1205,17_Grids.ipynb
+77.7,Approximating gamma,1227,1206,17_Grids.ipynb
+77.8,Example,1227,1206,17_Grids.ipynb
+77.9,Final conditions and payoffs,1228,1207,17_Grids.ipynb
+77.10,Boundary conditions,1228,1207,17_Grids.ipynb
+77.10.1,Other boundary conditions,1230,1209,17_Grids.ipynb
+77.11,The explicit finite-difference method,1231,1210,17_Grids.ipynb
+77.11.1,The Black–Scholes equation,1234,1213,17_Grids.ipynb
+77.12,Convergence of the explicit method,1234,1213,17_Grids.ipynb
+77.13,The Code # 1: European option,1236,1215,17_Grids.ipynb
+77.14,The Code # 2: American exercise,1240,1219,17_Grids.ipynb
+77.15,The Code # 3: 2-D output,1242,1221,17_Grids.ipynb
+77.16,Bilinear interpolation,1243,1222,17_Grids.ipynb
+77.17,Upwind differencing,1245,1224,17_Grids.ipynb
+77.18,Summary,1247,1226,17_Grids.ipynb
+78.1,Introduction,1248,1227,17_Grids.ipynb
+78.2,Implicit finite-difference methods,1248,1227,17_Grids.ipynb
+78.3,The Crank–Nicolson method,1250,1229,17_Grids.ipynb
+78.3.1,Boundary condition type I: V k+1 0 given,1252,1231,17_Grids.ipynb
+78.3.2,Boundary condition type II: Relationship between V k+1 0 and V k+ 1,1253,1232,17_Grids.ipynb
+78.3.3,Boundary condition type III: ∂2V/∂S2 = 0,1254,1233,17_Grids.ipynb
+78.3.4,The matrix equation,1254,1233,17_Grids.ipynb
+78.3.5,LU decomposition,1255,1234,17_Grids.ipynb
+78.3.6,"Successive over-relaxation, SOR",1257,1236,17_Grids.ipynb
+78.3.7,Optimal choice of ω,1260,1239,17_Grids.ipynb
+78.4,Comparison of finite-difference methods,1260,1239,17_Grids.ipynb
+78.5,Other methods,1262,1241,17_Grids.ipynb
+78.6,Douglas schemes,1262,1241,17_Grids.ipynb
+78.7,Three time-level methods,1263,1242,17_Grids.ipynb
+78.8,Richardson extrapolation,1264,1243,17_Grids.ipynb
+78.9,Free boundary problems and American options,1265,1244,17_Grids.ipynb
+78.9.1,Early exercise and the explicit method,1266,1245,17_Grids.ipynb
+78.9.2,Early exercise and Crank–Nicolson,1266,1245,17_Grids.ipynb
+78.10,Jump conditions,1267,1246,17_Grids.ipynb
+78.10.1,A discrete cashflow,1267,1246,17_Grids.ipynb
+78.10.2,Discretely paid dividend,1268,1247,17_Grids.ipynb
+78.11,Path-dependent options,1270,1249,17_Grids.ipynb
+78.11.1,Discretely sampled quantities,1270,1249,17_Grids.ipynb
+78.11.2,Continuously sampled quantities,1271,1250,17_Grids.ipynb
+78.12,Summary,1271,1250,17_Grids.ipynb
+79.1,Introduction,1274,1253,17_Grids.ipynb
+79.2,Two-factor models,1274,1253,17_Grids.ipynb
+79.3,The explicit method,1276,1255,17_Grids.ipynb
+79.3.1,Stability of the explicit method,1279,1258,17_Grids.ipynb
+79.4,Calculation time,1279,1258,17_Grids.ipynb
+79.5,Alternating Direction Implicit,1280,1259,17_Grids.ipynb
+79.6,The Hopscotch method,1281,1260,17_Grids.ipynb
+79.7,Summary,1282,1261,17_Grids.ipynb
+80.1,Introduction,1284,1263,18_Simulation.ipynb
+80.2,"Relationship between derivative values and simulations: Equities, indices, currencies, commodities",1284,1263,18_Simulation.ipynb
+80.3,Generating paths,1285,1264,18_Simulation.ipynb
+80.4,"Lognormal underlying, no path dependency",1287,1266,18_Simulation.ipynb
+80.5,Advantages of Monte Carlo simulation,1288,1267,18_Simulation.ipynb
+80.6,Using random numbers,1288,1267,18_Simulation.ipynb
+80.7,Generating normal variables,1289,1268,18_Simulation.ipynb
+80.7.1,Box–Muller,1290,1269,18_Simulation.ipynb
+80.8,"Real versus risk neutral, speculation versus hedging",1290,1269,18_Simulation.ipynb
+80.9,Interest rate products,1291,1270,18_Simulation.ipynb
+80.10,Calculating the greeks,1295,1274,18_Simulation.ipynb
+80.11,Higher dimensions: Cholesky factorization,1296,1275,18_Simulation.ipynb
+80.12,Calculation time,1297,1276,18_Simulation.ipynb
+80.13,Speeding up convergence,1298,1277,18_Simulation.ipynb
+80.13.1,Antithetic variables,1298,1277,18_Simulation.ipynb
+80.13.2,Control variate technique,1298,1277,18_Simulation.ipynb
+80.14,Pros and cons of Monte Carlo simulations,1299,1278,18_Simulation.ipynb
+80.15,American options,1299,1278,18_Simulation.ipynb
+80.16,Longstaff & Schwartz regression approach for American options,1300,1279,18_Simulation.ipynb
+80.17,Basis Functions,1304,1283,18_Simulation.ipynb
+80.18,Summary,1304,1283,18_Simulation.ipynb
+81.1,Introduction,1306,1285,18_Simulation.ipynb
+81.2,Regular grid,1306,1285,18_Simulation.ipynb
+81.3,Basic Monte Carlo integration,1307,1286,18_Simulation.ipynb
+81.4,Low-discrepancy sequences,1309,1288,18_Simulation.ipynb
+81.5,Advanced techniques,1313,1292,18_Simulation.ipynb
+81.6,Summary,1314,1293,18_Simulation.ipynb
+82.1,Introduction,1316,1295,18_Simulation.ipynb
+82.2,Kolmogorov equation,1316,1295,18_Simulation.ipynb
+82.3,Explicit one-factor model for a convertible bond,1317,1296,18_Simulation.ipynb
+82.4,"American call, implicit",1318,1297,18_Simulation.ipynb
+82.5,Explicit Parisian option,1320,1299,18_Simulation.ipynb
+82.6,Passport options,1321,1300,18_Simulation.ipynb
+82.7,Chooser passport option,1322,1301,18_Simulation.ipynb
+82.8,Explicit stochastic volatility,1324,1303,18_Simulation.ipynb
+82.9,Uncertain volatility,1325,1304,18_Simulation.ipynb
+82.10,Crash modeling,1325,1304,18_Simulation.ipynb
+82.11,Explicit Epstein–Wilmott solution,1326,1305,18_Simulation.ipynb
+82.12,Risky-bond calculator,1328,1307,18_Simulation.ipynb
+83.1,Introduction,1332,1311,18_Simulation.ipynb
+83.2,Monte Carlo pricing of a basket,1332,1311,18_Simulation.ipynb
+83.3,Quasi Monte Carlo pricing of a basket,1334,1313,18_Simulation.ipynb
+83.4,Monte Carlo for American options,1335,1314,18_Simulation.ipynb
+A.1,Introduction,1338,1317,18_Simulation.ipynb
+A.2,The different types of mathematics found in finance,1338,1317,18_Simulation.ipynb
+A.2.1,Modeling approaches,1339,1318,18_Simulation.ipynb
+A.2.2,The tools,1340,1319,18_Simulation.ipynb
+A.3,e,1341,1320,18_Simulation.ipynb
+A.4,log,1342,1321,18_Simulation.ipynb
+A.5,Differentiation and Taylor series,1342,1321,18_Simulation.ipynb
+A.6,Expectation and variance,1345,1324,18_Simulation.ipynb
+A.7,Another look at Black–Scholes,1346,1325,18_Simulation.ipynb
+A.8,Summary,1348,1327,18_Simulation.ipynb
