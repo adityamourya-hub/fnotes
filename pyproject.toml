@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fnotes"
+version = "0.1.0"
+description = "Offline financial-mathematics notebooks and pandas indicators"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.12",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+]
+
+[tool.setuptools]
+py-modules = ["technical_indicators"]
+
+[tool.setuptools.exclude-package-data]
+"*" = ["*.ipynb", "*.html", "*.csv"]

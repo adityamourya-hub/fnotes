@@ -49,3 +49,19 @@ Open a notebook on GitHub or download a lab and open Reader.html locally. Each f
 ## Verification
 
 Run `python3 check.py` at the root to run isolated unit tests and check saved notebook execution records. To recompute outputs, enter a lab and run `python3 verify.py`. The offline readers are snapshots. The original books are excluded.
+
+## Package installation
+
+The standalone pandas API can be built and installed locally from this repository:
+
+```bash
+python3 -m pip install --upgrade build
+python3 -m build
+python3 -m pip install dist/*.whl
+```
+
+The wheel exposes the `technical_indicators` module; it does not include the lab notebooks. This project is for offline study and synthetic-data research and does not place orders or connect to brokers.
+
+## Maintenance
+
+The repository is verified on Python 3.11 and 3.12 in GitHub Actions. See [CONTRIBUTING.md](CONTRIBUTING.md) for environment, test, build, and notebook-update instructions.
