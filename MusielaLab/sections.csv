@@ -1,0 +1,93 @@
+section,topic,print_start,pdf_start,coverage,notebooks
+1.1,Options,3,11,partial or simplified example,01_Replication.ipynb
+1.2,Futures and futures options,6,13,partial or simplified example,01_Replication.ipynb
+1.3,Forward contracts,7,13,worked example,01_Replication.ipynb
+1.4,Spot calls and puts,8,14,worked example,01_Replication.ipynb
+1.5,Futures calls and puts,19,19,partial or simplified example,01_Replication.ipynb
+1.6,Fair forward price,25,22,worked example,01_Replication.ipynb
+1.7,American style exercise,27,23,partial or simplified example,"01_Replication.ipynb, 05_American.ipynb"
+1.8,Universal inequalities,32,26,partial or simplified example,01_Replication.ipynb
+2.1,CRR lattice,36,28,worked example,02_Discrete.ipynb
+2.2,Martingale properties,46,33,partial or simplified example,02_Discrete.ipynb
+2.3,Continuous limit,51,35,worked example,02_Discrete.ipynb
+2.4,American valuation,56,38,worked example,"02_Discrete.ipynb, 05_American.ipynb"
+2.5,Dividend yield,61,40,worked example,"02_Discrete.ipynb, 03_Benchmarks.ipynb, 05_American.ipynb"
+2.6,Finite spot market,63,41,partial or simplified example,02_Discrete.ipynb
+2.7,Finite futures market,75,47,partial or simplified example,"02_Discrete.ipynb, 01_Replication.ipynb"
+2.8,Futures versus forwards,79,"missing start, resumes at 49",partial or simplified example,"02_Discrete.ipynb, 09_Rates.ipynb"
+2.9,Infinite states,82,50,partial or simplified example,"02_Discrete.ipynb, 18_Extensions.ipynb"
+3.1,Black–Scholes,84,51,partial or simplified example,"03_Benchmarks.ipynb, 16_Delta_Bot.ipynb"
+3.2,Dividend stocks,116,67,partial or simplified example,03_Benchmarks.ipynb
+3.3,Bachelier,122,70,worked example,03_Benchmarks.ipynb
+3.4,Black futures model,126,72,worked example,03_Benchmarks.ipynb
+3.5,Robustness and uncertain parameters,135,76,partial or simplified example,03_Benchmarks.ipynb
+4.1,Currency numeraires,147,81,partial or simplified example,04_Foreign_Assets.ipynb
+4.2,Currency forwards and options,152,84,worked example,04_Foreign_Assets.ipynb
+4.3,Foreign equity forwards,157,86,worked example,04_Foreign_Assets.ipynb
+4.4,Foreign futures,160,88,partial or simplified example,"04_Foreign_Assets.ipynb, 18_Extensions.ipynb"
+4.5,Foreign equity options,164,90,partial or simplified example,04_Foreign_Assets.ipynb
+5.1,American claims,172,94,worked example,05_American.ipynb
+5.2,Calls and puts,180,98,worked example,05_American.ipynb
+5.3,Early exercise premium,182,99,partial or simplified example,05_American.ipynb
+5.4,Analytical boundary methods,185,100,partial or simplified example,"05_American.ipynb, 18_Extensions.ipynb"
+5.5,American put approximations,188,102,partial or simplified example,"05_American.ipynb, 18_Extensions.ipynb"
+5.6,Dividend stocks,191,103,worked example,05_American.ipynb
+6.1,Packages,194,105,worked example,06_Exotics.ipynb
+6.2,Forward start,195,105,worked example,06_Exotics.ipynb
+6.3,Chooser,196,106,worked example,06_Exotics.ipynb
+6.4,Compound,197,106,worked example,06_Exotics.ipynb
+6.5,Digital,198,107,worked example,06_Exotics.ipynb
+6.6,Barriers,199,107,worked example,06_Exotics.ipynb
+6.7,Lookbacks,202,109,worked example,06_Exotics.ipynb
+6.8,Asian,206,111,worked example,06_Exotics.ipynb
+6.9,Baskets,209,112,worked example,06_Exotics.ipynb
+6.10,Quantile,213,114,worked example,06_Exotics.ipynb
+6.11,Other exotics,216,116,partial or simplified example,"06_Exotics.ipynb, 18_Extensions.ipynb"
+7.1,Implied volatility and sensitivities,219,117,partial or simplified example,"07_Volatility.ipynb, 16_Delta_Bot.ipynb"
+7.2,CEV and shifted lognormal,237,126,worked example,07_Volatility.ipynb
+7.3,Local volatility and mixture models,242,129,worked example,07_Volatility.ipynb
+7.4,Stochastic volatility,255,135,partial or simplified example,07_Volatility.ipynb
+7.5,Dynamics of surfaces,267,141,partial or simplified example,07_Volatility.ipynb
+7.6,Returns and realized variance,272,144,partial or simplified example,"07_Volatility.ipynb, 18_Extensions.ipynb"
+8.1,Standard market models,280,148,partial or simplified example,"08_Measures.ipynb, 15_Appendices.ipynb"
+8.2,Multidimensional Black–Scholes and hedge risk,298,157,partial or simplified example,08_Measures.ipynb
+9.1,Zero coupons,315,165,worked example,09_Rates.ipynb
+9.2,Coupon bonds,318,167,worked example,09_Rates.ipynb
+9.3,Interest rate futures,322,169,partial or simplified example,"09_Rates.ipynb, 19_Rate_Extensions.ipynb"
+9.4,Swaps and forward rate agreements,327,171,worked example,09_Rates.ipynb
+9.5,Stochastic bond prices,331,173,partial or simplified example,"09_Rates.ipynb, 11_HJM.ipynb"
+9.6,Forward measures,337,176,worked example,09_Rates.ipynb
+10.1,Single-factor models,348,182,partial or simplified example,10_Short_Rates.ipynb
+10.2,Multifactor models,367,191,partial or simplified example,"10_Short_Rates.ipynb, 19_Rate_Extensions.ipynb"
+10.3,Extended CIR,371,193,partial or simplified example,10_Short_Rates.ipynb
+11.1,HJM methodology,382,199,worked example,11_HJM.ipynb
+11.2,Gaussian HJM,392,204,worked example,11_HJM.ipynb
+11.3,European spot options,398,207,partial or simplified example,11_HJM.ipynb
+11.4,Volatilities and correlations,413,214,partial or simplified example,11_HJM.ipynb
+11.5,Futures pricing,416,216,partial or simplified example,"11_HJM.ipynb, 19_Rate_Extensions.ipynb"
+11.6,Rate pricing PDEs,421,218,partial or simplified example,"11_HJM.ipynb, 19_Rate_Extensions.ipynb"
+11.7,Further developments,429,222,reading only,11_HJM.ipynb
+12.1,Forward and futures rates,433,224,partial or simplified example,12_Market_Rates.ipynb
+12.2,Caps and floors,439,227,worked example,12_Market_Rates.ipynb
+12.3,Gaussian HJM rate derivatives,441,228,partial or simplified example,"12_Market_Rates.ipynb, 19_Rate_Extensions.ipynb"
+12.4,LIBOR market model,446,231,partial or simplified example,12_Market_Rates.ipynb
+12.5,Lognormal rate properties,458,237,partial or simplified example,12_Market_Rates.ipynb
+12.6,Lognormal cap valuation,464,240,worked example,12_Market_Rates.ipynb
+12.7,Model extensions,473,244,partial or simplified example,"12_Market_Rates.ipynb, 19_Rate_Extensions.ipynb"
+13.1,Swaps and swaptions,476,246,worked example,13_Swaps.ipynb
+13.2,Gaussian swaption models,485,250,partial or simplified example,"13_Swaps.ipynb, 19_Rate_Extensions.ipynb"
+13.3,Co-terminal swaps,488,252,partial or simplified example,13_Swaps.ipynb
+13.4,Co-initial swaps,497,256,partial or simplified example,13_Swaps.ipynb
+13.5,Co-sliding swaps,502,259,partial or simplified example,13_Swaps.ipynb
+13.6,Swap rate versus LIBOR models,508,262,partial or simplified example,"13_Swaps.ipynb, 19_Rate_Extensions.ipynb, 12_Market_Rates.ipynb"
+13.7,Markov-functional models,514,265,partial or simplified example,"13_Swaps.ipynb, 19_Rate_Extensions.ipynb"
+13.8,Flesaker–Hughston approach,521,268,partial or simplified example,13_Swaps.ipynb
+14.1,Cross-currency market,528,272 and 273,partial or simplified example,14_Cross_Currency.ipynb
+14.2,Gaussian cross-currency model,536,277,partial or simplified example,14_Cross_Currency.ipynb
+14.3,Forward-rate quanto cap,557,287,partial or simplified example,14_Cross_Currency.ipynb
+14.4,Concluding remarks,561,289,reading only,14_Cross_Currency.ipynb
+A,Conditional expectation,565,291,worked example,15_Appendices.ipynb
+B.1,Itô integral,569,293,worked example,15_Appendices.ipynb
+B.2,Girsanov,576,297,worked example,15_Appendices.ipynb
+B.3,Tanaka local time,578,298,worked example,15_Appendices.ipynb
+B.4,Brownian functionals,579,298,partial or simplified example,15_Appendices.ipynb

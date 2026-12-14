@@ -4,3 +4,4 @@ Open a lab for its study guide. Download its folder to rerun Jupyter, or open Re
 
 - [WilmottLab](WilmottLab/) · 24 notebooks
 - [JackelLab](JackelLab/) · 17 notebooks
+- [MusielaLab](MusielaLab/) · 20 notebooks
