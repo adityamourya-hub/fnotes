@@ -1,5 +1,10 @@
 # fnotes
 
+<!-- portfolio-context -->
+**Research track — Applied research.** Financial time-series methods and reproducible learning experiments. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
+
+
 13 pandas functions, 80 book notebooks and one end-to-end reinforcement learning experiment. The examples run offline with synthetic data and place no orders.
 
 ## [Trading bot · A2C with an LSTM](Trading_Bot.ipynb)
