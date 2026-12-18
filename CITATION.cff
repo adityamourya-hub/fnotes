@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use fnotes in teaching or research, please cite it using these metadata."
+title: "fnotes: quantitative-finance textbooks as runnable Python notebooks"
+abstract: >-
+  Eighty-one executed Jupyter notebooks that turn chapter ideas from five
+  quantitative-finance textbooks (Wilmott, Jäckel, Musiela and Rutkowski,
+  Levy, Björk) into Python experiments on synthetic data, with trading
+  ledgers, next-bar execution, look-ahead tests and negative controls.
+type: software
+authors:
+  - given-names: Aditya
+    family-names: Mourya
+repository-code: "https://github.com/adityamourya-hub/fnotes"
+url: "https://github.com/adityamourya-hub/fnotes"
+license: MIT
+version: 0.1.0
+keywords:
+  - quantitative finance
+  - derivatives pricing
+  - Monte Carlo
+  - backtesting
+  - Jupyter notebooks
+  - Python

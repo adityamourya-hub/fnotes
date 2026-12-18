@@ -1,0 +1,10 @@
+# Binder environment for the book labs. Keep in sync with ../requirements.txt.
+# The optional RL notebook (Trading_Bot.ipynb) also needs torch and gymnasium.
+numpy>=1.26
+scipy>=1.12
+pandas>=2.2
+matplotlib>=3.8
+nbformat>=5.10
+nbclient>=0.10
+ipykernel>=6.29
+jupyterlab>=4.1
