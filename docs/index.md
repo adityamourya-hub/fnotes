@@ -1,4 +1,4 @@
-[Home](../README.md) / Notebook index · [Investigations](experiments.md) · [Python guide](developer.md)
+[Compare parameters, metrics and exercises](parameters.md) · [Home](../README.md) / Notebook index · [Investigations](experiments.md) · [Python guide](developer.md)
 
 # 81 notebooks by subject
 

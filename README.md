@@ -1,6 +1,33 @@
-# fnotes
+# fnotes · Quantitative finance in Python
 
-*Experiments in pricing, risk and trade execution by [Aditya Mourya](https://github.com/adityamourya-hub).*
+**81 experiments** across five books and one independent reinforcement learning study. Written by [Aditya Mourya](https://github.com/adityamourya-hub).
+
+[Compare all 81 experiments](docs/parameters.md) · [Browse by subject](docs/index.md) · [Run the Python examples](docs/developer.md) · [Book guides](#reading-by-book)
+
+## Eleven days in the market
+
+A trading agent lost 6.67% while buy-and-hold lost 10.18%. I wanted to know whether the agent had picked good days. It held stock between open and close on just **11 of 248 sessions**.
+
+So I moved those trades to different dates, keeping the same time invested and number of fills.
+
+![The original return of −6.67% falls below the median of 239 shifted schedules](docs/figures/timing.png)
+
+The median shifted schedule lost 0.55%. The original result looks better against a fully invested account and worse against other ways of spending eleven days in the market.
+
+[Read the experiment](Trading_Bot.ipynb) · [Inspect the simulator](trading_bot.py) · [Check the accounting](test_trading_bot.py)
+
+These overlapping schedules use the full synthetic test period. They help explain a past result. They cannot select tomorrow’s trades.
+
+## Where to begin
+
+| If you trade | If you build trading software |
+| --- | --- |
+| Start with [six investigations](docs/experiments.md). Trace a change in fees through a drawdown halt, compare hedges and find the quotes that disappear before execution. | Start with [one trade](docs/developer.md#one-trade). Reconcile cash and inventory, check for future data and compare a numerical price with a known answer. |
+| **Take away** a way to separate timing, exposure and execution costs when evaluating a strategy. | **Take away** a set of repeatable checks for pricing models, feature pipelines and backtests. |
+
+Each notebook opens with its source, selected parameters, a metric to inspect and a developer exercise. The settings describe these experiments. Calibrate costs, liquidity and risk limits separately for any other market.
+
+## The first trade
 
 A stock closes at 100, then 200, then 220. At the first close, you decide to buy. How much of that move was yours?
 
