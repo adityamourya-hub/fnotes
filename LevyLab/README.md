@@ -1,6 +1,10 @@
 # George Levy · Computational Finance — Numerical Methods for Pricing Financial Instruments (2004)
 
-**Start with the [paper bot](09_Volatility_sizing_bot.ipynb)** or read the [chapter analysis](ANALYSIS.md). The downloadable Reader.html opens offline. All calculations use deterministic synthetic inputs by default. No broker connections.
+[fnotes](../README.md) · [All notebooks by subject](../docs/index.md) · [Python guide](../docs/developer.md)
+
+**[Why did the account paying fees finish ahead?](../docs/experiments.md#1-why-did-paying-fees-leave-more-money)** Run `python fee_sweep.py` in this folder after setup. The [comparison](fee_sweep.py) holds target weights fixed and shows how a change in costs can move the exit date.
+
+**Start with the [paper simulation](09_Volatility_sizing_bot.ipynb)** or read the [chapter analysis](ANALYSIS.md). Download the [reader](Reader.html) to browse offline. All calculations use deterministic synthetic inputs by default. No broker connections.
 
 ## Default run
 
@@ -13,11 +17,12 @@ From this lab folder with Python 3.11+ and a local Python Jupyter kernel, run th
 ```sh
 python3 -m pip install -r requirements.txt
 python3 -m unittest
-python3 verify.py
 python3 -m jupyterlab
 ```
 
-The verification command reruns and overwrites notebook outputs. The reader preserves the original results. To try your own prices change source in the final notebook to a CSV path with Date (YYYY-MM-DD) and Close. Supply at least 420 unique ascending daily rows with finite positive prices. Use consistent split treatment. No dividend events, calendars or missing sessions are inferred.
+To rerun and overwrite notebook outputs, use `python3 verify.py`. The reader preserves the original results. To try your own prices change source in the final notebook to a CSV path with Date (YYYY-MM-DD) and Close. Supply at least 420 unique ascending daily rows with finite positive prices. Use consistent split treatment. No dividend events, calendars or missing sessions are inferred.
+
+For [factor risk](08_Factor_risk.ipynb), the constrained fit retries once if its original start fails. The retry scales the starting variance to the factor while keeping the same likelihood and parameter bounds. Both attempts must respect the same persistence constraint.
 
 ## Experiments
 

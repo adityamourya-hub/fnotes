@@ -1,5 +1,9 @@
 # Wilmott quantitative finance lab
 
+[fnotes](../README.md) · [All notebooks by subject](../docs/index.md) · [Python guide](../docs/developer.md)
+
+**[How much of the drawdown came from exposure?](../docs/experiments.md#2-what-did-the-strategy-avoid)** Compare the vote with a constant allocation. In [paper.py](paper.py), check which units earned each move and whether the fees reconcile.
+
 **24 executed Jupyter notebooks · 83 chapter experiments · 28 figures**
 
 Start with [the daily bot](00_Paper_Bot.ipynb) or [the options bot](20_Options_Bot.ipynb). To browse the saved results without Python, open [the offline reader](Reader.html). For the full chapter analysis, see [the reading guide](ANALYSIS.md).

@@ -19,12 +19,19 @@ def loss(p,x,df=None):
     return np.mean(np.log(scale)-t.logpdf(x/scale,df))
 
 def fit(x,df=None,symmetric=False):
-    res=minimize(loss,[.04,.06,.85,0 if symmetric else .08],args=(np.asarray(x),df),
-        method='SLSQP',bounds=[(1e-7,None),(0,.999),(0,.999),(0,0 if symmetric else 1.99)],
-        constraints=dict(type='ineq',fun=lambda p:.999-p[1]-p[2]-.5*p[3]),
-        options={'ftol':1e-10,'maxiter':500})
-    if not res.success: raise RuntimeError(res.message)
-    return res.x
+    x = np.asarray(x)
+    leverage = 0 if symmetric else .08
+    persistence = .06 + .85 + leverage / 2
+    # Keep the original start. If it fails on a small factor, match the
+    # starting unconditional variance to that factor's mean squared return.
+    for omega in (.04, max(1e-7, (1 - persistence) * np.mean(x*x))):
+        res = minimize(loss, [omega, .06, .85, leverage], args=(x, df),
+            method='SLSQP', bounds=[(1e-7,None),(0,.999),(0,.999),(0,0 if symmetric else 1.99)],
+            constraints=dict(type='ineq',fun=lambda p:.999-p[1]-p[2]-.5*p[3]),
+            options={'ftol':1e-10,'maxiter':500})
+        if res.success:
+            return res.x
+    raise RuntimeError(res.message)
 
 def signals(s,warm=320):
     x=100*np.log(s).diff().dropna()

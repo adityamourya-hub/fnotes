@@ -1,6 +1,10 @@
 # Tomas Björk · Arbitrage Theory in Continuous Time (second edition)
 
-**Start with the [paper bot](10_Hedging_bot.ipynb)** or read the [chapter analysis](ANALYSIS.md). The downloadable Reader.html opens offline. All calculations use deterministic synthetic inputs by default. No broker connections.
+[fnotes](../README.md) · [All notebooks by subject](../docs/index.md) · [Python guide](../docs/developer.md)
+
+**[Would you pay for the second hedge?](../docs/experiments.md#5-what-did-the-second-hedge-buy)** Compare the worst cycle with the average cycle. Then use [the cash test](test_lab.py) to account for funding, option marks and transaction costs on each day.
+
+**Start with the [paper simulation](10_Hedging_bot.ipynb)** or read the [chapter analysis](ANALYSIS.md). Download the [reader](Reader.html) to browse offline. All calculations use deterministic synthetic inputs by default. No broker connections.
 
 ## Default run
 
@@ -13,11 +17,10 @@ From this lab folder with Python 3.11+ and a local Python Jupyter kernel, run th
 ```sh
 python3 -m pip install -r requirements.txt
 python3 -m unittest
-python3 verify.py
 python3 -m jupyterlab
 ```
 
-The verification command reruns and overwrites notebook outputs. The reader preserves the original results. To try your own prices change source in the final notebook to a CSV path with Date (YYYY-MM-DD) and Close. Supply at least 211 unique ascending daily rows with finite positive prices. Use consistent split treatment. No dividend events, calendars or missing sessions are inferred.
+To rerun and overwrite notebook outputs, use `python3 verify.py`. The reader preserves the original results. To try your own prices change source in the final notebook to a CSV path with Date (YYYY-MM-DD) and Close. Supply at least 211 unique ascending daily rows with finite positive prices. Use consistent split treatment. No dividend events, calendars or missing sessions are inferred.
 
 ## Experiments
 

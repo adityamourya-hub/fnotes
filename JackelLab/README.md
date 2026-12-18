@@ -1,5 +1,9 @@
 # Monte Carlo trading lab
 
+[fnotes](../README.md) · [All notebooks by subject](../docs/index.md) · [Python guide](../docs/developer.md)
+
+**[Can a simulation change the date you stop trading?](../docs/experiments.md#3-can-the-random-numbers-change-the-exit)** Hold the trend rule fixed. Follow a change in the estimated tail loss through [mc.py](mc.py) to the first day two accounts disagree about staying invested.
+
 Peter Jäckel · *Monte Carlo Methods in Finance* · Wiley, 2002
 
 **17 executed notebooks · 56 Python cells · 14 figures · 7 regression tests**

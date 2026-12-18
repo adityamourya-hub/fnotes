@@ -1,5 +1,9 @@
 # Martingale methods for trading and hedging
 
+[fnotes](../README.md) · [All notebooks by subject](../docs/index.md) · [Python guide](../docs/developer.md)
+
+**[How many apparent opportunities survive a second quote?](../docs/experiments.md#4-which-leg-of-the-trade-was-unavailable)** Start with the [negative controls](17_Validation.ipynb). Then follow one conversion through [desk.py](desk.py), from the executable bid and ask to the expiry cash flow.
+
 Marek Musiela and Marek Rutkowski · *Martingale Methods in Financial Modelling* · Second edition, Springer, 2005
 
 **20 executed notebooks · 56 experiments · 76 code cells · 19 figures**
