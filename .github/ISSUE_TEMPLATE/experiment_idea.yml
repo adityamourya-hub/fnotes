@@ -1,0 +1,37 @@
+name: Experiment or improvement idea
+description: Suggest a new experiment, a missing chapter, a negative control or a clearer explanation.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: lab
+    attributes:
+      label: Which lab?
+      options:
+        - Wilmott
+        - Jäckel
+        - Musiela–Rutkowski
+        - Levy
+        - Björk
+        - RL agent
+        - Indicators / docs / tooling
+        - A new book
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What would the experiment show, and which chapter or result does it relate to?
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How would we know it's right?
+      description: A hand-checkable number, a known closed-form price, or a test that should fail without it.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to open a pull request for this.

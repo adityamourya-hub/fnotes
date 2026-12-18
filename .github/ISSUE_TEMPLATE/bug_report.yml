@@ -1,0 +1,45 @@
+name: Bug or wrong number
+description: A notebook errors, a test fails, or a result doesn't reconcile.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking the numbers. A small, reproducible example helps the most.
+  - type: input
+    id: location
+    attributes:
+      label: Notebook or file
+      description: Path and, if relevant, the section or cell.
+      placeholder: WilmottLab/19_Validation.ipynb, section 1
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Paste the traceback, or the number you got next to the number you expected and how you derived it.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. python -m pip install -r requirements.txt
+        2. Run All in ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Output of `python --version` and your operating system.
+      placeholder: Python 3.12.4, macOS 15
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I ran the notebook from a fresh kernel inside its lab folder.
+        - label: I searched existing issues for the same problem.

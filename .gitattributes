@@ -1,0 +1,3 @@
+# Offline readers are generated snapshots of the notebooks. Exclude them from
+# GitHub's language statistics and collapse them in diffs.
+*/Reader.html linguist-generated=true

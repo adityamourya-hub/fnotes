@@ -1,13 +1,26 @@
 [build-system]
-requires = ["setuptools>=69", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "fnotes"
 version = "0.1.0"
-description = "Offline financial-mathematics notebooks and pandas indicators"
+description = "Quantitative-finance textbooks as runnable Python notebooks, plus a small pandas indicator module"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Aditya Mourya" }]
 requires-python = ">=3.11"
+keywords = [
+    "quantitative-finance",
+    "derivatives",
+    "option-pricing",
+    "monte-carlo",
+    "backtesting",
+    "technical-indicators",
+    "jupyter",
+    "pandas",
+]
 dependencies = [
     "numpy>=1.26",
     "pandas>=2.2",
@@ -15,11 +28,24 @@ dependencies = [
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "Framework :: Jupyter",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Office/Business :: Financial",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering :: Mathematics",
 ]
+
+[project.urls]
+Homepage = "https://github.com/adityamourya-hub/fnotes"
+Documentation = "https://github.com/adityamourya-hub/fnotes/blob/main/docs/index.md"
+Issues = "https://github.com/adityamourya-hub/fnotes/issues"
+Changelog = "https://github.com/adityamourya-hub/fnotes/blob/main/CHANGELOG.md"
 
 [tool.setuptools]
 py-modules = ["technical_indicators"]
