@@ -25,7 +25,7 @@ jobs:
           cache: pip
 
       - name: Install verification dependencies
-        run: python -m pip install --upgrade pip build -r requirements.txt
+        run: python -m pip install --upgrade pip build -r requirements.txt "mcp>=2,<3"
 
       - name: Check Binder requirements match
         run: diff <(grep -v '^#' .binder/requirements.txt) requirements.txt
