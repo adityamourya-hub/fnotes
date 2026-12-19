@@ -7,10 +7,11 @@
 [![Verify](https://github.com/adityamourya-hub/fnotes/actions/workflows/verify.yml/badge.svg)](https://github.com/adityamourya-hub/fnotes/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB.svg?logo=python&logoColor=white)](pyproject.toml)
-[![81 notebooks](https://img.shields.io/badge/notebooks-81%20executed-F37626.svg?logo=jupyter&logoColor=white)](docs/index.md)
+[![86 notebooks](https://img.shields.io/badge/notebooks-86%20executed-F37626.svg?logo=jupyter&logoColor=white)](docs/index.md)
+[![MCP server](https://img.shields.io/badge/MCP-Claude%20%7C%20ChatGPT-1d2bd8.svg)](fnotes_mcp/README.md)
 [![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/adityamourya-hub/fnotes/main?urlpath=lab)
 
-[Quick start](#quick-start) · [What's inside](#whats-inside) · [All 81 notebooks](docs/index.md) · [Six investigations](docs/experiments.md) · [Python guide](docs/developer.md) · [Contributing](CONTRIBUTING.md)
+[Quick start](#quick-start) · [What's inside](#whats-inside) · [All 86 notebooks](docs/index.md) · [MCP server](fnotes_mcp/README.md) · [Six investigations](docs/experiments.md) · [Python guide](docs/developer.md) · [Contributing](CONTRIBUTING.md)
 
 </div>
 
@@ -22,11 +23,12 @@
 
 Most finance notebooks stop at the formula. These keep going until the idea has to **trade**: orders fill at the next bar, fees are charged, cash and inventory must reconcile, and every backtest is tested for look-ahead before its result is believed.
 
-- 📚 **Read the chapter, then run it.** 81 executed Jupyter notebooks, each citing the chapters it covers, plus a chapter-by-chapter map for every book.
+- 📚 **Read the chapter, then run it.** 86 executed Jupyter notebooks, each citing the chapters it covers, plus a chapter-by-chapter map for every book.
 - 🔍 **Backtests that try to prove themselves wrong.** Shifted-date placebos, negative controls, fee sweeps and constant-exposure baselines sit next to every headline number.
 - ✏️ **Small enough to check by hand.** Toy price paths with numbers you can verify with a pencil, and `assert` statements that fail when they drift.
 - 🔒 **Nothing to sign up for.** Synthetic data by default, with no API keys, broker or network access. Bring your own CSV when you're ready.
-- ✅ **Verified on every push.** CI runs the unit tests and audits all 338 saved code cells for errors.
+- 🤖 **Use it from Claude or ChatGPT.** An [MCP server](fnotes_mcp/README.md) exposes the indicators, backtests, option pricing and a simulated paper ledger, and every backtest it returns comes with its checks attached.
+- ✅ **Verified on every push.** CI runs the unit tests and audits all 361 saved code cells for errors.
 
 ### Who is it for?
 
@@ -60,7 +62,7 @@ On Windows, activate with `.venv\Scripts\Activate.ps1`. Keep each notebook besid
 
 ## What's inside
 
-Five book labs and one independent study. Each lab has its own guide, a chapter map and an offline reader.
+Five book labs, one independent study and a lab for AI assistants. Each lab has its own guide, a chapter map and an offline reader.
 
 | Lab | Based on | What you'll work through | Start here |
 | --- | --- | --- | --- |
@@ -70,8 +72,9 @@ Five book labs and one independent study. Each lab has its own guide, a chapter 
 | [**Levy**](LevyLab/README.md)<br><sub>9 notebooks</sub> | George Levy, *Computational Finance* | Pricing interfaces, American exercise, GJR volatility, likelihood diagnostics, factor risk | [Volatility sizing bot](LevyLab/09_Volatility_sizing_bot.ipynb) |
 | [**Björk**](BjorkLab/README.md)<br><sub>10 notebooks</sub> | Tomas Björk, *Arbitrage Theory in Continuous Time*, 2nd ed. | State prices, stochastic calculus, optimal control, forward measures, delta–gamma hedging | [Hedging bot](BjorkLab/10_Hedging_bot.ipynb) |
 | **RL agent**<br><sub>1 notebook</sub> | Independent study | Recurrent actor–critic (A2C) trading agent with next-open fills | [Trading bot](Trading_Bot.ipynb) |
+| [**MCP**](McpLab/README.md)<br><sub>5 notebooks</sub> | fnotes MCP server | Indicators, falsification-first backtests, option pricing and a paper ledger, called by Claude or ChatGPT | [Connect an assistant](McpLab/00_Connect.ipynb) |
 
-Prefer to browse by topic? See [all 81 notebooks by subject](docs/index.md) or [compare parameters and metrics](docs/parameters.md). The repository also ships [13 pandas indicators](technical_indicators.py) as a small installable module.
+Prefer to browse by topic? See [all 86 notebooks by subject](docs/index.md) or [compare parameters and metrics](docs/parameters.md). The repository also ships [13 pandas indicators](technical_indicators.py) as a small installable module.
 
 > The books themselves are **not** included. Every notebook is an original Python experiment that cites the chapters it draws on. Get the books for the theory.
 
@@ -141,6 +144,8 @@ fnotes/
 │   ├── test_lab.py       # unit tests for the lab's modules
 │   └── verify.py         # re-execute notebooks and refresh saved outputs
 ├── Trading_Bot.ipynb, trading_bot.py    # recurrent A2C agent (optional RL deps)
+├── McpLab/                              # notebooks that call the MCP server through the protocol
+├── fnotes_mcp/                          # MCP server for Claude, ChatGPT and other assistants
 ├── technical_indicators.py              # 13 pandas indicators (installable)
 ├── docs/                                # subject index, investigations, Python guide
 └── check.py                             # run every test and audit every notebook
@@ -149,7 +154,7 @@ fnotes/
 ## Verify it yourself
 
 ```sh
-python check.py          # all unit tests + audit of 81 notebooks' saved execution
+python check.py          # all unit tests + audit of 86 notebooks' saved execution
 cd WilmottLab && python verify.py 00 19   # re-run selected notebooks (rewrites outputs)
 ```
 

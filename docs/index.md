@@ -1,6 +1,6 @@
 [Compare parameters, metrics and exercises](parameters.md) · [Home](../README.md) / Notebook index · [Investigations](experiments.md) · [Python guide](developer.md)
 
-# 81 notebooks by subject
+# 86 notebooks by subject
 
 Each notebook appears once below. The numbers refer to the original lab order. You can read the saved tables and figures directly on GitHub.
 
@@ -12,6 +12,7 @@ Each notebook appears once below. The numbers refer to the original lab order. Y
 - [Simulation and numerical error](#simulation-and-numerical-error) · 12
 - [Exercise and path dependence](#exercise-and-path-dependence) · 9
 - [Rates and currencies](#rates-and-currencies) · 14
+- [Research tools for AI assistants](#research-tools-for-ai-assistants) · 5
 
 ## Execution and signals
 
@@ -149,3 +150,15 @@ Track the unit of account, the discount curve and the dates of the cash flows.
 | Wilmott 15 | [Bound rate risk without assigning probabilities](../WilmottLab/15_Rate_Bounds.ipynb) |
 | Musiela & Rutkowski 04 | [Separate currency conversion and quanto effects](../MusielaLab/04_Foreign_Assets.ipynb) |
 | Musiela & Rutkowski 14 | [Value cross-currency exposures consistently](../MusielaLab/14_Cross_Currency.ipynb) |
+
+## Research tools for AI assistants
+
+Give an assistant the tools, then check what it was given. Every call below goes through the MCP protocol. [Server guide](../fnotes_mcp/README.md)
+
+| Lab | Experiment |
+| --- | --- |
+| MCP 00 | [Connect an assistant to the research tools](../McpLab/00_Connect.ipynb) |
+| MCP 01 | [Compute features through the protocol](../McpLab/01_Indicators.ipynb) |
+| MCP 02 | [Backtest a rule with its checks attached](../McpLab/02_Backtest_checks.ipynb) |
+| MCP 03 | [Price and invert options with cross-checks](../McpLab/03_Options.ipynb) |
+| MCP 04 | [Keep a simulated ledger that reconciles](../McpLab/04_Paper_ledger.ipynb) |

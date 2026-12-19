@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [semantic versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- `fnotes_mcp`, an MCP server for Claude, ChatGPT and other assistants over stdio or streamable HTTP. It provides indicators, backtests with baselines, look-ahead, placebo and fee checks, option pricing with cross-checks, a simulated paper ledger, and `search`/`fetch` over the notebooks.
+- `McpLab`, five executed notebooks and protocol-level tests that call every tool and check the results.
+
 ## [0.1.0] — first public release
 
 ### Added
